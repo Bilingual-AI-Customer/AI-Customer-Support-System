@@ -1,0 +1,1276 @@
+text,text_clean,category,intent,flags,has_placeholder,sim
+how to talk to a fucking person?,how to talk to a fucking person,CONTACT,contact_human_agent,BILW,False,0.5701355760812088
+I try to change the fucking personal details,i try to change the fucking personal details,ACCOUNT,edit_account,BLMW,False,0.6363124076210915
+wanna use thed freemium profile can ya help me,wanna use thed freemium profile can ya help me,ACCOUNT,switch_account,BCILQZ,False,0.4270651291228056
+"I want to enter a new shipping address, can you help me?",i want to enter a new shipping address can you help me,SHIPPING,set_up_shipping_address,BCIL,False,0.6671760151005441
+help me write a review,help me write a review,FEEDBACK,review,BL,False,0.6950895788928613
+can uhelp me to make a complaint againsy ur business,can uhelp me to make a complaint againsy ur business,FEEDBACK,complaint,BILQZ,False,0.5986012486613637
+I'm trying to demand fucking refunds of money,i'm trying to demand fucking refunds of money,REFUND,get_refund,BLMQW,False,0.5336852088199012
+where to see the bloody rebate current status?,where to see the bloody rebate current status,REFUND,track_refund,BILW,False,0.631816321163779
+deleting freemium account,deleting freemium account,ACCOUNT,delete_account,BKL,False,0.5008225591509862
+"I am looking for the delivery methods, I need assistance",i am looking for the delivery methods i need assistance,DELIVERY,delivery_options,BCEL,False,0.6377030413461882
+I want assistance receiving a compensation,i want assistance receiving a compensation,REFUND,get_refund,BL,False,0.5766250799754944
+problems with swapping a product of purchase {{Order Number}},problems with swapping a product of purchase ph_order_number,ORDER,change_order,BLM,True,0.6726516649665476
+help to seee the eta of purchase {{Order Number}},help to seee the eta of purchase ph_order_number,ORDER,track_order,BLQZ,True,0.6456542652187104
+i want assistance reporting issueswith online payment,i want assistance reporting issueswith online payment,PAYMENT,payment_issue,BLMQZ,False,0.5230388394475324
+i do not know what to do to see hte termination charges,i do not know what to do to see hte termination charges,CANCEL,check_cancellation_fee,BELMQZ,False,0.6302995620414458
+where could I get information about shipping period?,where could i get information about shipping period,DELIVERY,delivery_period,BILP,False,0.6790800088708342
+"I cannot understand you, I have got to speak with someone",i cannot understand you i have got to speak with someone,CONTACT,contact_human_agent,BCEL,False,0.5959962234162748
+"I no longer need my {{Account Category}} account, I want to cancel it",i no longer need my ph_account_category account i want to cancel it,ACCOUNT,delete_account,BCEL,True,0.6509572622087112
+i dont know what to do tl talk to an agent,i dont know what to do tl talk to an agent,CONTACT,contact_human_agent,BQZ,False,0.5811338297237105
+i need assistance to send my feedback aboutur company,i need assistance to send my feedback aboutur company,FEEDBACK,review,BLQZ,False,0.610376546707515
+report a trouble wuth payments,report a trouble wuth payments,PAYMENT,payment_issue,BLMZ,False,0.6422852874071977
+"I have to leave a comment for a product, I need assistance",i have to leave a comment for a product i need assistance,FEEDBACK,review,BCL,False,0.6367239274409513
+update personal data,update personal data,ACCOUNT,edit_account,BKL,False,0.5995950192533641
+how ot edit order {{Order Number}}?,how ot edit order ph_order_number,ORDER,change_order,BILZ,True,0.5762349468031864
+"I forgot my user password, help me to reset it",i forgot my user password help me to reset it,ACCOUNT,recover_password,BCL,False,0.5000178362532333
+anybody available at customer support,anybody available at customer support,CONTACT,contact_customer_service,BL,False,0.5662833383239966
+I don't know what I have to do to earn something,i don't know what i have to do to earn something,ORDER,place_order,BL,False,0.685711503022127
+looking for invoice from {{Person Name}},looking for invoice from ph_person_name,INVOICE,check_invoice,BKL,True,0.6277305616643082
+i try to send feedback about ur services,i try to send feedback about ur services,FEEDBACK,review,BLQ,False,0.6898262423181379
+I want assistance ordering something,i want assistance ordering something,ORDER,place_order,BL,False,0.6620458659999438
+i want heop to recover my pass,i want heop to recover my pass,ACCOUNT,recover_password,BLQZ,False,0.4621941466236953
+I don't know how I can acquire some fucking articles,i don't know how i can acquire some fucking articles,ORDER,place_order,BLMW,False,0.6510112757839004
+can I restore my user pwd?,can i restore my user pwd,ACCOUNT,recover_password,BILQ,False,0.6273303010969904
+updating information on premium account,updating information on premium account,ACCOUNT,edit_account,BKL,False,0.6788967383697284
+wanna sign up too the company newsletter i need help,wanna sign up too the company newsletter i need help,SUBSCRIPTION,newsletter_subscription,BCLQZ,False,0.48794942216079834
+I would like information about {{Account Category}} account deletions,i would like information about ph_account_category account deletions,ACCOUNT,delete_account,BLMP,True,0.5067034475267143
+I want assistance submitting the delivery address,i want assistance submitting the delivery address,SHIPPING,set_up_shipping_address,BL,False,0.6652966197694452
+I want help shopping an article,i want help shopping an article,ORDER,place_order,BL,False,0.6776809753517783
+have problems wth canceling purchase {{Order Number}},have problems wth canceling purchase ph_order_number,ORDER,cancel_order,BLMQZ,True,0.6100702272118692
+i do ont know how i can report an issue with payment,i do ont know how i can report an issue with payment,PAYMENT,payment_issue,BEQZ,False,0.5843017722320304
+troubles setting up the secondary shipping address,troubles setting up the secondary shipping address,SHIPPING,set_up_shipping_address,BLM,False,0.6967239107170192
+wanna edit my user info how to do it,wanna edit my user info how to do it,ACCOUNT,edit_account,BCILQ,False,0.4044996499767561
+correct data on gold account,correct data on gold account,ACCOUNT,edit_account,BKL,False,0.6870317605850687
+get invoices from {{Person Name}},get invoices from ph_person_name,INVOICE,get_invoice,BKM,True,0.6456070942855848
+"I lost my profile PIN, where do I restore it?",i lost my profile pin where do i restore it,ACCOUNT,recover_password,BCIL,False,0.5897128462200913
+wqhere to obtain rebates of money,wqhere to obtain rebates of money,REFUND,get_refund,BILMQZ,False,0.66754344662591
+"someone stole my PIN, I want assistance to restore it",someone stole my pin i want assistance to restore it,ACCOUNT,recover_password,BCL,False,0.5726588309946493
+I need help acquiring several of your article,i need help acquiring several of your article,ORDER,place_order,BLM,False,0.6644061284602367
+problem with freemium account cancellations,problem with freemium account cancellations,ACCOUNT,delete_account,BLM,False,0.6133472342399923
+is there an section to send my feedback for a product,is there an section to send my feedback for a product,FEEDBACK,review,BILQZ,False,0.6320077731616177
+rebating  {{Refund Amount}} dollars,rebating ph_refund_amount dollars,REFUND,get_refund,BKLMZ,True,0.5305696261876682
+I want to open an {{Account Type}} account,i want to open an ph_account_type account,ACCOUNT,create_account,BLZ,True,0.5282777755236523
+i have ot change to the standard account how do i do it,i have ot change to the standard account how do i do it,ACCOUNT,switch_account,BCILQZ,False,0.6541338202004359
+"I cannot understand a word you say, can I contact someone?",i cannot understand a word you say can i contact someone,CONTACT,contact_human_agent,BCEIL,False,0.5716263869119336
+help me ot get a restitution of my money,help me ot get a restitution of my money,REFUND,get_refund,BLZ,False,0.6047572677247917
+need assistancee to check your damn reimbursement policy,need assistancee to check your damn reimbursement policy,REFUND,check_refund_policy,BLQWZ,False,0.5313668351050935
+changing details on standard account,changing details on standard account,ACCOUNT,edit_account,BKLM,False,0.695508600182086
+help me switching an article of purchase {{Order Number}},help me switching an article of purchase ph_order_number,ORDER,change_order,BL,True,0.6671805586961438
+where to request reimbursements,where to request reimbursements,REFUND,get_refund,BILMQ,False,0.6350615065078569
+help me to talk to customer suport,help me to talk to customer suport,CONTACT,contact_customer_service,BLZ,False,0.5311991215016699
+what do i need to do to recover my user account pin code,what do i need to do to recover my user account pin code,ACCOUNT,recover_password,BILQ,False,0.6518854853203181
+see cancellation charge,see cancellation charge,CANCEL,check_cancellation_fee,BKL,False,0.6993842775736328
+i want help submitting the shipping address,i want help submitting the shipping address,SHIPPING,set_up_shipping_address,BLQ,False,0.6764495379913835
+I have a problem setting a delivery address up,i have a problem setting a delivery address up,SHIPPING,set_up_shipping_address,BL,False,0.6718168670668248
+"I never use the pro account, I want to delete it",i never use the pro account i want to delete it,ACCOUNT,delete_account,BCEL,False,0.5599281036216673
+"I have to edit my account, could I get some help?",i have to edit my account could i get some help,ACCOUNT,edit_account,BCIP,False,0.5844314040331048
+order 00004587345current status,order 00004587345current status,ORDER,track_order,BKLZ,False,0.6653128602241507
+i want assistanec to list ur payment options,i want assistanec to list ur payment options,PAYMENT,check_payment_methods,BLQZ,False,0.5535600544270542
+I  need assistance closing my platinum account,i need assistance closing my platinum account,ACCOUNT,delete_account,BLZ,False,0.6939598400457417
+I want toleave an opinion for a service,i want toleave an opinion for a service,FEEDBACK,review,BLZ,False,0.619828441698798
+where to shop some of ur item,where to shop some of ur item,ORDER,place_order,BILMQ,False,0.6571590088000295
+need assistance seeing the payment methods,need assistance seeing the payment methods,PAYMENT,check_payment_methods,BLQ,False,0.5634033093085714
+i dont know how i can add several items to purchase {{Order Number}},i dont know how i can add several items to purchase ph_order_number,ORDER,change_order,BLMQ,True,0.5986875171523939
+"I have to earn an article, how can I do it?",i have to earn an article how can i do it,ORDER,place_order,BCIL,False,0.6747261565533519
+assistance to see what hours i can contact customersupport,assistance to see what hours i can contact customersupport,CONTACT,contact_customer_service,BLQZ,False,0.6514115716813207
+wana see the allowed payment modalities how can i do it,wana see the allowed payment modalities how can i do it,PAYMENT,check_payment_methods,BCILQZ,False,0.6254968981749018
+i want help to close my {{Account Category}} accouny,i want help to close my ph_account_category accouny,ACCOUNT,delete_account,BLQZ,True,0.6752071998283831
+what do I need to do to edit order {{Order Number}}?,what do i need to do to edit order ph_order_number,ORDER,change_order,BIL,True,0.6960953925346479
+I don't know how I could remove the platinum account,i don't know how i could remove the platinum account,ACCOUNT,delete_account,BLP,False,0.6616191730563774
+need to change the details on my user profile help me,need to change the details on my user profile help me,ACCOUNT,edit_account,BCLMQ,False,0.6886425807602304
+how do I create a bloody {{Account Category}} account for my father?,how do i create a bloody ph_account_category account for my father,ACCOUNT,create_account,BILW,True,0.5235211925438706
+I want support modifying my address,i want support modifying my address,SHIPPING,change_shipping_address,BL,False,0.6949922048118831
+i do not nkow how to see the early termination penalty,i do not nkow how to see the early termination penalty,CANCEL,check_cancellation_fee,BELQZ,False,0.6988478463923475
+editdata on {{Account Category}} account,editdata on ph_account_category account,ACCOUNT,edit_account,BKLZ,True,0.6762836462522741
+I odn't know how I could speak to customer support,i odn't know how i could speak to customer support,CONTACT,contact_customer_service,BLPZ,False,0.5592342593260613
+my card was declined help to inform oof a payment issue,my card was declined help to inform oof a payment issue,PAYMENT,payment_issue,BCLQZ,False,0.6409193742272226
+removing gold acconut,removing gold acconut,ACCOUNT,delete_account,BKLZ,False,0.6545417634629145
+check invoice from eight purchases ago,check invoice from eight purchases ago,INVOICE,check_invoice,BKM,False,0.5659792358685991
+is it possible to delete my freemium account?,is it possible to delete my freemium account,ACCOUNT,delete_account,BIL,False,0.565926609732932
+I need assistance to omdify my address,i need assistance to omdify my address,SHIPPING,change_shipping_address,BLZ,False,0.6960984998414069
+canceling freemium account,canceling freemium account,ACCOUNT,delete_account,BKL,False,0.5281916686175224
+is it possible to submit feedback for ur services,is it possible to submit feedback for ur services,FEEDBACK,review,BILQ,False,0.6224990352772539
+show cancellation charges,show cancellation charges,CANCEL,check_cancellation_fee,BKLM,False,0.663333110345537
+how can I get information about freemium account deletions?,how can i get information about freemium account deletions,ACCOUNT,delete_account,BILM,False,0.6934682104953188
+"I am having an error signing up, can I get some help?",i am having an error signing up can i get some help,ACCOUNT,registration_problems,BCEIL,False,0.5520638731120482
+i need help with canceling orer {{Order Number}},i need help with canceling orer ph_order_number,ORDER,cancel_order,BQZ,True,0.6067803768385556
+I need information about modifying my shipping address,i need information about modifying my shipping address,SHIPPING,change_shipping_address,BL,False,0.6726596143375126
+asistance cancelling purchase {{Order Number}},asistance cancelling purchase ph_order_number,ORDER,cancel_order,BLZ,True,0.6661833979846907
+"I have got to see the fucking delivery methods, I need help",i have got to see the fucking delivery methods i need help,DELIVERY,delivery_options,BCLW,False,0.5806678413059149
+can uhelp me downloading my invoice #12588,can uhelp me downloading my invoice 12588,INVOICE,get_invoice,BILQ,False,0.6784053619654431
+ned assistance checking ur available payment methods,ned assistance checking ur available payment methods,PAYMENT,check_payment_methods,BLQZ,False,0.578178533987215
+how do I update my delivery address?,how do i update my delivery address,SHIPPING,change_shipping_address,BIL,False,0.6172702930951641
+need help checking the current status ofv the compensation,need help checking the current status ofv the compensation,REFUND,track_refund,BLQZ,False,0.5767804039776295
+I need help opening a new goddamn gold account,i need help opening a new goddamn gold account,ACCOUNT,create_account,BLW,False,0.5232485243159817
+how can I find informnation about a key retrieval?,how can i find informnation about a key retrieval,ACCOUNT,recover_password,BILZ,False,0.4857290571200148
+wanna list  ur payment options could i get some help,wanna list ur payment options could i get some help,PAYMENT,check_payment_methods,BCILPQZ,False,0.4992216801671545
+where can i unsubscribe from ur fucking  newsletter,where can i unsubscribe from ur fucking newsletter,SUBSCRIPTION,newsletter_subscription,BILQWZ,False,0.5957082451387351
+i have got to correct the user data can i get some help,i have got to correct the user data can i get some help,ACCOUNT,edit_account,BCILQ,False,0.4875344328718295
+I don't know how to change a item of purchase {{Order Number}},i don't know how to change a item of purchase ph_order_number,ORDER,change_order,BLZ,True,0.6571561770629877
+"I can't afford my last item, cancel purchase {{Order Number}}",i can't afford my last item cancel purchase ph_order_number,ORDER,cancel_order,BCLN,True,0.6009778053168869
+there are issues updating my address,there are issues updating my address,SHIPPING,change_shipping_address,BLM,False,0.4883754171645246
+i dont know how i can buy an item,i dont know how i can buy an item,ORDER,place_order,BQ,False,0.687247123382579
+would it be possible to inform of damn errors with payments?,would it be possible to inform of damn errors with payments,PAYMENT,payment_issue,BILMPW,False,0.622902952752774
+removing platinum account,removing platinum account,ACCOUNT,delete_account,BKL,False,0.5039805896380285
+I want help tosee the status of order {{Order Number}},i want help tosee the status of order ph_order_number,ORDER,track_order,BLZ,True,0.6973243635801443
+open a {{Account Type}} acount for my dad,open a ph_account_type acount for my dad,ACCOUNT,create_account,BLZ,True,0.6676044633015792
+I want to talk to a goddamn human agent,i want to talk to a goddamn human agent,CONTACT,contact_human_agent,BLW,False,0.5700627752245616
+"the payment failed, assistance informing of an issue",the payment failed assistance informing of an issue,PAYMENT,payment_issue,BCL,False,0.5980834273924028
+i lost the bills from {{Person Name}} can ya ifnd it for me,i lost the bills from ph_person_name can ya ifnd it for me,INVOICE,check_invoice,BCILMQZ,True,0.6812070329231381
+i cant find the bill #00108 will umail it to me,i cant find the bill 00108 will umail it to me,INVOICE,get_invoice,BCILPQ,False,0.41998895269760733
+"I have not signed up, can I open a platinum account?",i have not signed up can i open a platinum account,ACCOUNT,create_account,BCEIL,False,0.5561050565982134
+how do i talk with customer support,how do i talk with customer support,CONTACT,contact_customer_service,BILQ,False,0.6732535421442141
+what do I have to do to recover my user PIN?,what do i have to do to recover my user pin,ACCOUNT,recover_password,BIL,False,0.6731686527756905
+"I expect a rebate of {{Refund Amount}} dollars, was it processed already",i expect a rebate of ph_refund_amount dollars was it processed already,REFUND,track_refund,BCL,True,0.697499768746531
+"I cannot find the early termination fee, I need help",i cannot find the early termination fee i need help,CANCEL,check_cancellation_fee,BCEL,False,0.697649713802321
+cancel purchase113542617735902,cancel purchase113542617735902,ORDER,cancel_order,BKLZ,False,0.5754061647645946
+modifying data on freemium account,modifying data on freemium account,ACCOUNT,edit_account,BL,False,0.6953462181109397
+"I have got to leave a comment for a product, how do I do it?",i have got to leave a comment for a product how do i do it,FEEDBACK,review,BCIL,False,0.6194067784127649
+wanna know more about modifying my delivery address,wanna know more about modifying my delivery address,SHIPPING,change_shipping_address,BLQ,False,0.6270413662462889
+what do I need ot do to reset my user PIN?,what do i need ot do to reset my user pin,ACCOUNT,recover_password,BILZ,False,0.5950694999086499
+I need assistance obtaining rebates of money,i need assistance obtaining rebates of money,REFUND,get_refund,BLM,False,0.5790048613584914
+i want help seeing ur allowed paymnet methods,i want help seeing ur allowed paymnet methods,PAYMENT,check_payment_methods,BLQZ,False,0.49613466653729593
+would it be possible to obtain a reimbursement of my money,would it be possible to obtain a reimbursement of my money,REFUND,get_refund,BILPQ,False,0.684351441738329
+want assistancd purchasing several of ur product,want assistancd purchasing several of ur product,ORDER,place_order,BLMQZ,False,0.6073398478924753
+edit data on standard account,edit data on standard account,ACCOUNT,edit_account,BKL,False,0.6914572303287732
+error editing shipping address,error editing shipping address,SHIPPING,change_shipping_address,BKL,False,0.6119448591240396
+I am trying to retrieve the PIN of my user profile,i am trying to retrieve the pin of my user profile,ACCOUNT,recover_password,BL,False,0.6970051086907713
+need help ordering some products,need help ordering some products,ORDER,place_order,BLMQ,False,0.6732700194114895
+need help filing an complaint against your company,need help filing an complaint against your company,FEEDBACK,complaint,BLQZ,False,0.5815171347918519
+"I have lost my password, oculd you help me to recover it?",i have lost my password oculd you help me to recover it,ACCOUNT,recover_password,BCILPVZ,False,0.5956806046132731
+modify details on gold account,modify details on gold account,ACCOUNT,edit_account,BKLM,False,0.6789342626712216
+is it possible to check your paymet modalities?,is it possible to check your paymet modalities,PAYMENT,check_payment_methods,BILZ,False,0.654689444464358
+can uhelp me seeing the withdrawal charge,can uhelp me seeing the withdrawal charge,CANCEL,check_cancellation_fee,BILQ,False,0.6927672731680902
+want help checking ur reimbursement policy,want help checking ur reimbursement policy,REFUND,check_refund_policy,BLQ,False,0.6745521970680822
+create {{Account Type}} accountfor wife,create ph_account_type accountfor wife,ACCOUNT,create_account,BKLZ,True,0.663679590115026
+change a damn item of purchase {{Order Number}},change a damn item of purchase ph_order_number,ORDER,change_order,BLW,True,0.579724696995969
+"I would like to close my standard account, can you help me?",i would like to close my standard account can you help me,ACCOUNT,delete_account,BCILP,False,0.6126439876826857
+changing to freemium account,changing to freemium account,ACCOUNT,switch_account,BKL,False,0.6653465428758911
+modifying information on standard account,modifying information on standard account,ACCOUNT,edit_account,BKL,False,0.6884243293623984
+i dont know how i can report damn issues with payments,i dont know how i can report damn issues with payments,PAYMENT,payment_issue,BMQW,False,0.5094437145738846
+"I have paid {{Currency Symbol}}{{Refund Amount}} for a purchase, I want to get a refund",i have paid ph_currency_symbol ph_refund_amount for a purchase i want to get a refund,REFUND,get_refund,BCELMV,True,0.66506377140788
+"I have to shop an article, I need help",i have to shop an article i need help,ORDER,place_order,BCL,False,0.6832014559475315
+"I cannot find the termination penalty, can I get some help?",i cannot find the termination penalty can i get some help,CANCEL,check_cancellation_fee,BCEIL,False,0.5311945024736315
+i dont know how i can see the delivery options,i dont know how i can see the delivery options,DELIVERY,delivery_options,BLQ,False,0.6228005895098748
+I don't know how to remove the {{Account Category}} account,i don't know how to remove the ph_account_category account,ACCOUNT,delete_account,BL,True,0.682418484502142
+can ya help me cancel a {{Account Type}} cacount,can ya help me cancel a ph_account_type cacount,ACCOUNT,delete_account,BILQZ,True,0.5590400023992871
+can ya help me updating the details included on my account,can ya help me updating the details included on my account,ACCOUNT,edit_account,BILMQ,False,0.6820850129424264
+"I am not happy with your work, I need help making a claim",i am not happy with your work i need help making a claim,FEEDBACK,complaint,BCEL,False,0.641429571412832
+I have troubles entering a different shipping address,i have troubles entering a different shipping address,SHIPPING,set_up_shipping_address,BLM,False,0.6749553940533728
+how do I recover my account PIN code?,how do i recover my account pin code,ACCOUNT,recover_password,BIL,False,0.6986281517101212
+i have lost my pass what do i need to do to recover it,i have lost my pass what do i need to do to recover it,ACCOUNT,recover_password,BCILQV,False,0.5392958392863844
+"someone stole my user key, help me retrieving it",someone stole my user key help me retrieving it,ACCOUNT,recover_password,BCL,False,0.5960503678286523
+need assistnce acquiring an item,need assistnce acquiring an item,ORDER,place_order,BLQZ,False,0.6324823821425299
+I cannot submit a shipping address,i cannot submit a shipping address,SHIPPING,set_up_shipping_address,BEL,False,0.625287397271747
+"I want to see the methods for delivery, how could I do it?",i want to see the methods for delivery how could i do it,DELIVERY,delivery_options,BCILP,False,0.6744050292590361
+i want assistance checking ur accepted payment options,i want assistance checking ur accepted payment options,PAYMENT,check_payment_methods,BLQ,False,0.6755067734731455
+I'm looking for infdormation about editing the address,i'm looking for infdormation about editing the address,SHIPPING,change_shipping_address,BELQZ,False,0.5606561057336237
+"I can't open a profile, I have to report a sign-up issue",i can't open a profile i have to report a sign up issue,ACCOUNT,registration_problems,BCLN,False,0.6392360211099519
+"I have got to open a new bloody {{Account Type}} account, I need help",i have got to open a new bloody ph_account_type account i need help,ACCOUNT,create_account,BCLW,True,0.6569771501127443
+can uhelp me to recover te pwd of my user,can uhelp me to recover te pwd of my user,ACCOUNT,recover_password,BILQZ,False,0.4887963908173044
+change information on freemium account,change information on freemium account,ACCOUNT,edit_account,BKL,False,0.6676768677706296
+i want help ordering some articles,i want help ordering some articles,ORDER,place_order,BLMQ,False,0.6939111727864591
+i lost my profile pass want help to restore it,i lost my profile pass want help to restore it,ACCOUNT,recover_password,BCLQ,False,0.48093446926558603
+remove {{Account Category}} account,remove ph_account_category account,ACCOUNT,delete_account,BKL,True,0.6891272922450921
+"I have got to see the methods for shipment, how do I do it?",i have got to see the methods for shipment how do i do it,DELIVERY,delivery_options,BCIL,False,0.6919365069168935
+can uhelp me see ur alolwed payment modalities,can uhelp me see ur alolwed payment modalities,PAYMENT,check_payment_methods,BILQZ,False,0.6801181613044245
+filing claim against your business,filing claim against your business,FEEDBACK,complaint,BL,False,0.6944519510192048
+help writing a review for your company,help writing a review for your company,FEEDBACK,review,BL,False,0.6866770446132132
+"I would like to track my rebate, can you help me?",i would like to track my rebate can you help me,REFUND,track_refund,BCILP,False,0.5799401767518779
+need assistance seeing what shipping methods I have,need assistance seeing what shipping methods i have,DELIVERY,delivery_options,BLMQ,False,0.6933175247536536
+changing data on gold account,changing data on gold account,ACCOUNT,edit_account,BL,False,0.6891535599872364
+modifying info on premium account,modifying info on premium account,ACCOUNT,edit_account,BKLQ,False,0.6780663378138457
+problem with changing some products of purchase {{Order Number}},problem with changing some products of purchase ph_order_number,ORDER,change_order,BLM,True,0.6294441628515461
+I want help trying to moidfy my address,i want help trying to moidfy my address,SHIPPING,change_shipping_address,BLZ,False,0.5492734299927353
+I need help retrieving my goddamn account password,i need help retrieving my goddamn account password,ACCOUNT,recover_password,BLW,False,0.5098053063516501
+where can i shop some articles,where can i shop some articles,ORDER,place_order,BILMQ,False,0.6668982283904448
+i cant make transfers notify of a trouble with payment,i cant make transfers notify of a trouble with payment,PAYMENT,payment_issue,BCLMQ,False,0.5439054236195913
+I need assistance signing up to your damn newsletter,i need assistance signing up to your damn newsletter,SUBSCRIPTION,newsletter_subscription,BLW,False,0.6529690797281416
+see purchase {{Order Number}} goddamn status,see purchase ph_order_number goddamn status,ORDER,track_order,BLW,True,0.620219538750356
+"I want to receive the fucking corporate newsletter, help me",i want to receive the fucking corporate newsletter help me,SUBSCRIPTION,newsletter_subscription,BCLW,False,0.6141832305453783
+i dont know what i need to do to cancel a pro account,i dont know what i need to do to cancel a pro account,ACCOUNT,delete_account,BLQ,False,0.6212647401840654
+see the bill #85632,see the bill 85632,INVOICE,check_invoice,BL,False,0.6721189442468217
+i do not know what to doi to leave a review for ur company,i do not know what to doi to leave a review for ur company,FEEDBACK,review,BEQZ,False,0.5959842312703852
+i have top inform of goddamn sign-up problems could uhelp me,i have top inform of goddamn sign up problems could uhelp me,ACCOUNT,registration_problems,BCILMPQWZ,False,0.4934008967932412
+do you have newsletter?,do you have newsletter,SUBSCRIPTION,newsletter_subscription,BIL,False,0.5670162950417601
+have a problem with the deletio of my premium account,have a problem with the deletio of my premium account,ACCOUNT,delete_account,BLQZ,False,0.6780028220017382
+I cannot unsubscribe to your newslettewr,i cannot unsubscribe to your newslettewr,SUBSCRIPTION,newsletter_subscription,BELZ,False,0.6841371716450612
+need to download my invoice #37777 will ya help me,need to download my invoice 37777 will ya help me,INVOICE,get_invoice,BCILPQ,False,0.6329782488189751
+opdn standard account,opdn standard account,ACCOUNT,create_account,BKLZ,False,0.513864662531845
+i cant edit my shippin address,i cant edit my shippin address,SHIPPING,change_shipping_address,BLQZ,False,0.6388961867145703
+"I have to see the shipping options, could I get some help?",i have to see the shipping options could i get some help,DELIVERY,delivery_options,BCILP,False,0.6169419191055726
+"I lost the bill #00108, show it to me",i lost the bill 00108 show it to me,INVOICE,check_invoice,BCL,False,0.6637556102541438
+"I can't remember my bloody access key, can I restore it?",i can't remember my bloody access key can i restore it,ACCOUNT,recover_password,BCILW,False,0.48286595146778166
+I have got to recover my user pwd,i have got to recover my user pwd,ACCOUNT,recover_password,BLQ,False,0.6102954919431302
+i cannot unsubscribe from urnewsletter,i cannot unsubscribe from urnewsletter,SUBSCRIPTION,newsletter_subscription,BELQZ,False,0.5484499883690279
+want assistance to find the bill #85632,want assistance to find the bill 85632,INVOICE,check_invoice,BLQ,False,0.6952649176061884
+can you help me checking what shipping options I have?,can you help me checking what shipping options i have,DELIVERY,delivery_options,BILM,False,0.6676558080329872
+"I need to download the invoice #00108, how can I do it?",i need to download the invoice 00108 how can i do it,INVOICE,get_invoice,BCIL,False,0.6452145047605546
+"the fucking shipping address changed, could you update it?",the fucking shipping address changed could you update it,SHIPPING,change_shipping_address,BCILPW,False,0.648112096139414
+i have gog to restore the pin code of my account i need help,i have gog to restore the pin code of my account i need help,ACCOUNT,recover_password,BCLQZ,False,0.6874065360695337
+wanna ask for rebates,wanna ask for rebates,REFUND,get_refund,BLMQ,False,0.6402616989724077
+can uhelp me speak tyo somebody,can uhelp me speak tyo somebody,CONTACT,contact_human_agent,BILQZ,False,0.5686750165630917
+i want help tosee the withdrawal fee,i want help tosee the withdrawal fee,CANCEL,check_cancellation_fee,BLQZ,False,0.673598064482881
+i need help to get reimbursements,i need help to get reimbursements,REFUND,get_refund,BLMQ,False,0.6336653506289084
+can ya help me submit feedback about ur company,can ya help me submit feedback about ur company,FEEDBACK,review,BILQ,False,0.6357362606532442
+I cannot track the reimbursement,i cannot track the reimbursement,REFUND,track_refund,BELN,False,0.6621486899778035
+where to pucrhase some items,where to pucrhase some items,ORDER,place_order,BILMQZ,False,0.5736741771341234
+I'd like to talk to an operatro,i'd like to talk to an operatro,CONTACT,contact_human_agent,BLPQZ,False,0.6653930076778172
+give me information about {{Account Type}} account cancellations,give me information about ph_account_type account cancellations,ACCOUNT,delete_account,BLM,True,0.5830611411235883
+edit details oon {{Account Type}} account,edit details oon ph_account_type account,ACCOUNT,edit_account,BKLMZ,True,0.6274590459880836
+how can i add some bloody products to order {{Order Number}},how can i add some bloody products to order ph_order_number,ORDER,change_order,BILMQW,True,0.6640798567692557
+can uhelp me unsubscribe to the company newsletter,can uhelp me unsubscribe to the company newsletter,SUBSCRIPTION,newsletter_subscription,BILQ,False,0.6458000715171579
+updating information on platinum account,updating information on platinum account,ACCOUNT,edit_account,BKL,False,0.6803354637677943
+I don't want purchase {{Order Number}},i don't want purchase ph_order_number,ORDER,cancel_order,BLN,True,0.5949172874399299
+i cant notifyof a registration issue,i cant notifyof a registration issue,ACCOUNT,registration_problems,BLNQZ,False,0.6769350681754749
+"I need to send feedback for a product, how to do it?",i need to send feedback for a product how to do it,FEEDBACK,review,BCIL,False,0.6992149499030232
+"I need to change the address, will you help me?",i need to change the address will you help me,SHIPPING,change_shipping_address,BCILP,False,0.5878109790679431
+modify info on premium account,modify info on premium account,ACCOUNT,edit_account,BKLQ,False,0.6773234459780849
+i domt know what to do to see the available payment options,i domt know what to do to see the available payment options,PAYMENT,check_payment_methods,BLQZ,False,0.624230938165203
+wanna check ur refund policy i need help,wanna check ur refund policy i need help,REFUND,check_refund_policy,BCQ,False,0.6998367156833409
+I want assistance retrieving my user access key,i want assistance retrieving my user access key,ACCOUNT,recover_password,BL,False,0.6905176127609882
+"I have to submit my feedback about a service, help me",i have to submit my feedback about a service help me,FEEDBACK,review,BCL,False,0.5818566933780955
+where to leave a comment about your company?,where to leave a comment about your company,FEEDBACK,review,BIL,False,0.6811884148379832
+modify order00004587345,modify order00004587345,ORDER,change_order,BLZ,False,0.5043650344078366
+could I contact an operator?,could i contact an operator,CONTACT,contact_human_agent,BILP,False,0.6720484393304365
+need help chatting with a person,need help chatting with a person,CONTACT,contact_human_agent,BLQ,False,0.6941990073976323
+i dont know what to do to send my feedback for ur products,i dont know what to do to send my feedback for ur products,FEEDBACK,review,BLQ,False,0.6501341676594321
+I don't know how I can notify of issues with damn sign-up,i don't know how i can notify of issues with damn sign up,ACCOUNT,registration_problems,BLMW,False,0.6822195123977635
+creatingnew {{Account Type}} account,creatingnew ph_account_type account,ACCOUNT,create_account,BKLZ,True,0.5580234611598743
+i need help purchasing some of ur item,i need help purchasing some of ur item,ORDER,place_order,BLMQ,False,0.5883386779079971
+"I have got to see your payment modalities, will you help me?",i have got to see your payment modalities will you help me,PAYMENT,check_payment_methods,BCILP,False,0.6306689370389634
+i ahve an issue submitting a new delivery address,i ahve an issue submitting a new delivery address,SHIPPING,set_up_shipping_address,BLQZ,False,0.6436722806205101
+how can I demand reimbursements of my money?,how can i demand reimbursements of my money,REFUND,get_refund,BILM,False,0.6547930799139731
+I have to inform of damn problems with payment,i have to inform of damn problems with payment,PAYMENT,payment_issue,BLMW,False,0.659705097395871
+I want to check the withdeawal charges,i want to check the withdeawal charges,CANCEL,check_cancellation_fee,BLMZ,False,0.5553840375855094
+change info on pro account,change info on pro account,ACCOUNT,edit_account,BKLQ,False,0.6794493121130846
+seeing bill #12588,seeing bill 12588,INVOICE,check_invoice,BKL,False,0.6449632975469146
+where can i leave my feedback about ur products,where can i leave my feedback about ur products,FEEDBACK,review,BILQ,False,0.6923364212685877
+can you help me canceling the goddamn platinum account?,can you help me canceling the goddamn platinum account,ACCOUNT,delete_account,BILW,False,0.6080193359884967
+clsoe {{Account Category}} account,clsoe ph_account_category account,ACCOUNT,delete_account,BKLZ,True,0.49804139431250993
+assistance to solve a fucking payment error,assistance to solve a fucking payment error,PAYMENT,payment_issue,BLW,False,0.6166739886409218
+I'm trying to enter an shipping address,i'm trying to enter an shipping address,SHIPPING,set_up_shipping_address,BLQZ,False,0.662226548344103
+need help calling damn customer assistanec,need help calling damn customer assistanec,CONTACT,contact_customer_service,BLQWZ,False,0.5601298619849829
+I want assistance to list your payment modalities,i want assistance to list your payment modalities,PAYMENT,check_payment_methods,BL,False,0.681112854015961
+want assistance canceling the standard account,want assistance canceling the standard account,ACCOUNT,delete_account,BLQ,False,0.563652574776236
+where do i switch to the gold account,where do i switch to the gold account,ACCOUNT,switch_account,BIQ,False,0.6990714296150983
+where can i get compensations of my money,where can i get compensations of my money,REFUND,get_refund,BILMQ,False,0.698375229601783
+I need assistance tocancel order {{Order Number}},i need assistance tocancel order ph_order_number,ORDER,cancel_order,BZ,True,0.6349090312599426
+edit information on {{Account Category}} account,edit information on ph_account_category account,ACCOUNT,edit_account,BKL,True,0.6787841401882466
+can you help me asking for refunds?,can you help me asking for refunds,REFUND,get_refund,BILM,False,0.6759142129093496
+I want information about the delivery methods,i want information about the delivery methods,DELIVERY,delivery_options,BL,False,0.6347093622560513
+can ushow me the accepted payment metyods,can ushow me the accepted payment metyods,PAYMENT,check_payment_methods,BILQZ,False,0.6529651881157136
+i have a question about thepayments,i have a question about thepayments,PAYMENT,payment_issue,BLMQZ,False,0.6623205232733704
+can uhelp me swap something ofpurchase {{Order Number}},can uhelp me swap something ofpurchase ph_order_number,ORDER,change_order,BILQZ,True,0.6637485089078838
+problem with cancelig order {{Order Number}},problem with cancelig order ph_order_number,ORDER,cancel_order,BZ,True,0.6452233423428763
+I want help to check the bloody shipment methods,i want help to check the bloody shipment methods,DELIVERY,delivery_options,BLW,False,0.5760173411366252
+problem with {{Account Type}} account removals,problem with ph_account_type account removals,ACCOUNT,delete_account,BLM,True,0.6495571038688331
+"I wold like to talk to customer service, could you help me?",i wold like to talk to customer service could you help me,CONTACT,contact_customer_service,BCILPZ,False,0.6453782649764728
+how could I speak to an agent?,how could i speak to an agent,CONTACT,contact_human_agent,BILP,False,0.6818388070183176
+"I want to file a damn reclamation, how can I do it?",i want to file a damn reclamation how can i do it,FEEDBACK,complaint,BCILW,False,0.6527863877872486
+want help deleting several articles from  purchase {{Order Number}},want help deleting several articles from purchase ph_order_number,ORDER,change_order,BLMQZ,True,0.638801229790444
+I need hepp requesting compensations,i need hepp requesting compensations,REFUND,get_refund,BLMZ,False,0.44993584505963946
+check at what time i can reach ucstomer service,check at what time i can reach ucstomer service,CONTACT,contact_customer_service,BLQZ,False,0.6943019080935977
+I need assistance obtaining compensations of my money,i need assistance obtaining compensations of my money,REFUND,get_refund,BLM,False,0.5971727506866145
+deleting gold account,deleting gold account,ACCOUNT,delete_account,BKL,False,0.5032876478869163
+I need help to deelete a pro account,i need help to deelete a pro account,ACCOUNT,delete_account,BLZ,False,0.49835281062263137
+show your money back guarantee,show your money back guarantee,REFUND,check_refund_policy,BKL,False,0.6971396957345021
+sign up to company newsletter,sign up to company newsletter,SUBSCRIPTION,newsletter_subscription,BKL,False,0.6502040789882457
+wanna set a shipping address up help me,wanna set a shipping address up help me,SHIPPING,set_up_shipping_address,BCLQ,False,0.6473769726159528
+"I want to check the withdrawal charges, how to do it?",i want to check the withdrawal charges how to do it,CANCEL,check_cancellation_fee,BCILM,False,0.6979416682823693
+can I look for invoice #00108?,can i look for invoice 00108,INVOICE,check_invoice,BIL,False,0.64003670594612
+can you help me requesting compensations?,can you help me requesting compensations,REFUND,get_refund,BILM,False,0.6697781307350874
+correcting information on {{Account Category}} account,correcting information on ph_account_category account,ACCOUNT,edit_account,BKL,True,0.691545212683003
+I want assistance settnig up the delivery address,i want assistance settnig up the delivery address,SHIPPING,set_up_shipping_address,BLZ,False,0.6627422276740403
+"my address has changed, could you help me changing it?",my address has changed could you help me changing it,SHIPPING,change_shipping_address,BCILP,False,0.5040975042532291
+do you have a section to leave an review for a service?,do you have a section to leave an review for a service,FEEDBACK,review,BILZ,False,0.5927533931798746
+i dont know what i nede to do to get the bill #00108,i dont know what i nede to do to get the bill 00108,INVOICE,get_invoice,BLQZ,False,0.6494962998405623
+i have errors changing mydelivery address,i have errors changing mydelivery address,SHIPPING,change_shipping_address,BLMQZ,False,0.49757978637502653
+change to {{Account Category}} account,change to ph_account_category account,ACCOUNT,switch_account,BKL,True,0.6862511857377607
+want help to receive a damn restitution  of money,want help to receive a damn restitution of money,REFUND,get_refund,BLQWZ,False,0.5898842579349957
+i have to update the data on my profile i need help,i have to update the data on my profile i need help,ACCOUNT,edit_account,BCLQ,False,0.5943046731621503
+I can't track my reimbursement,i can't track my reimbursement,REFUND,track_refund,BLN,False,0.6387286855064294
+wanna know more about updating my delivery address,wanna know more about updating my delivery address,SHIPPING,change_shipping_address,BLQ,False,0.6162394799719159
+I am trying to see the fucking withdrawal charges,i am trying to see the fucking withdrawal charges,CANCEL,check_cancellation_fee,BLMW,False,0.6376182877240499
+I need assistance to make an consumer complaint,i need assistance to make an consumer complaint,FEEDBACK,complaint,BLZ,False,0.5557312422966573
+i try to check whathours customer support available is,i try to check whathours customer support available is,CONTACT,contact_customer_service,BLQZ,False,0.6198204831179513
+I want  a {{Account Category}} account,i want a ph_account_category account,ACCOUNT,create_account,BLZ,True,0.6823502310575017
+I have to list your goddamn available payment modalities,i have to list your goddamn available payment modalities,PAYMENT,check_payment_methods,BLW,False,0.6378641582716806
+i have go to notify of a problem with a signup,i have go to notify of a problem with a signup,ACCOUNT,registration_problems,BLQZ,False,0.6735018584809334
+i cant register how to inform of a damn sign-up issue,i cant register how to inform of a damn sign up issue,ACCOUNT,registration_problems,BCILNQW,False,0.6486160322519581
+wasnna acquire some articles can i get some help,wasnna acquire some articles can i get some help,ORDER,place_order,BCILMQZ,False,0.6702617731768641
+I cannot talk with somebody,i cannot talk with somebody,CONTACT,contact_human_agent,BEL,False,0.6669608644644168
+edit details on gold account,edit details on gold account,ACCOUNT,edit_account,BKLM,False,0.6744995283399972
+notifying o issues with signup,notifying o issues with signup,ACCOUNT,registration_problems,BKLMZ,False,0.6651882644495787
+where can I submit a shipping address?,where can i submit a shipping address,SHIPPING,set_up_shipping_address,BIL,False,0.6234471179535048
+"I want to check the goddamn rebate status, how to do it?",i want to check the goddamn rebate status how to do it,REFUND,track_refund,BCILW,False,0.5557364987633813
+"I want to check what delivery options I have, how to do it?",i want to check what delivery options i have how to do it,DELIVERY,delivery_options,BCIM,False,0.6715082480803394
+i have to check bill #37777 can i get some help,i have to check bill 37777 can i get some help,INVOICE,check_invoice,BCILQ,False,0.5997872260333027
+can ya help me to change to another account,can ya help me to change to another account,ACCOUNT,switch_account,BILQ,False,0.608717107873489
+changing data on platinum account,changing data on platinum account,ACCOUNT,edit_account,BL,False,0.6913080510106624
+I don't know how I could oen a premium account for my fiance,i don't know how i could oen a premium account for my fiance,ACCOUNT,create_account,BLPZ,False,0.6856920730597518
+i have got to get my invoice #12588 can i get some help,i have got to get my invoice 12588 can i get some help,INVOICE,get_invoice,BCIQ,False,0.5510919160779919
+"I paid {{Currency Symbol}}{{Refund Amount}} for a product, is it possible to get a refund?",i paid ph_currency_symbol ph_refund_amount for a product is it possible to get a refund,REFUND,get_refund,BCIM,True,0.5962632461783571
+where do I reset the password fo my user profile?,where do i reset the password fo my user profile,ACCOUNT,recover_password,BILZ,False,0.6151589039726145
+can i place an oeder from {{Delivery City}},can i place an oeder from ph_delivery_city,DELIVERY,delivery_options,BIQSZ,True,0.6254605936343904
+how to check the fucking rebate current status?,how to check the fucking rebate current status,REFUND,track_refund,BILW,False,0.6371148164388616
+I want help to purchase several damn products,i want help to purchase several damn products,ORDER,place_order,BLMW,False,0.564038075278236
+I do not know how I can acquire several of yoru article,i do not know how i can acquire several of yoru article,ORDER,place_order,BELMZ,False,0.6234473697150607
+need to inform o a signup error,need to inform o a signup error,ACCOUNT,registration_problems,BLQZ,False,0.6275418236578402
+wanna submit a secondary shipping address how can i d it,wanna submit a secondary shipping address how can i d it,SHIPPING,set_up_shipping_address,BCILQZ,False,0.6390557402654115
+how do I see the withdrawal charge?,how do i see the withdrawal charge,CANCEL,check_cancellation_fee,BIL,False,0.6708477937357276
+"I cannot sign up, I need to notify of registration issues",i cannot sign up i need to notify of registration issues,ACCOUNT,registration_problems,BCELMN,False,0.6088995041261805
+trouble setting the shipping address up,trouble setting the shipping address up,SHIPPING,set_up_shipping_address,BL,False,0.6985106602419153
+help to report a registration problem,help to report a registration problem,ACCOUNT,registration_problems,BL,False,0.6863097268685878
+"I want to sign up to the newsletter, will you help me?",i want to sign up to the newsletter will you help me,SUBSCRIPTION,newsletter_subscription,BCILP,False,0.6989493707875551
+check invoice from June,check invoice from june,INVOICE,check_invoice,BK,False,0.5766294005206735
+I need help seeing hte early exit charge,i need help seeing hte early exit charge,CANCEL,check_cancellation_fee,BLZ,False,0.5818170496985304
+I want help acquiring a product,i want help acquiring a product,ORDER,place_order,BL,False,0.6384577747318386
+where do I file a reclamation?,where do i file a reclamation,FEEDBACK,complaint,BIL,False,0.6558298034702014
+"I have got to edit my goddamn account, could you help me?",i have got to edit my goddamn account could you help me,ACCOUNT,edit_account,BCIPW,False,0.5200721019892932
+need help to file an customer claim against ur organization,need help to file an customer claim against ur organization,FEEDBACK,complaint,BLQZ,False,0.6768432211707762
+how can i remove a platinum acclunt,how can i remove a platinum acclunt,ACCOUNT,delete_account,BILQZ,False,0.6123077091009819
+edit details oon gold account,edit details oon gold account,ACCOUNT,edit_account,BKLMZ,False,0.5980222277618459
+help deiting the address,help deiting the address,SHIPPING,change_shipping_address,BLZ,False,0.5313991229680838
+need help lpocating the bloody invoice from {{Person Name}},need help lpocating the bloody invoice from ph_person_name,INVOICE,check_invoice,BLQWZ,True,0.5103892514195864
+assistance to see thd early termination fee,assistance to see thd early termination fee,CANCEL,check_cancellation_fee,BLZ,False,0.6751652404144413
+I don't know how I can modify the address,i don't know how i can modify the address,SHIPPING,change_shipping_address,BL,False,0.6366209474652326
+wanna shop a few of ur item how do i do it,wanna shop a few of ur item how do i do it,ORDER,place_order,BCILMQ,False,0.5672331806309533
+I have problems with the termination of my standard account,i have problems with the termination of my standard account,ACCOUNT,delete_account,BLM,False,0.6478659159707466
+can uhelp me see how soon can i expect the artikcle,can uhelp me see how soon can i expect the artikcle,DELIVERY,delivery_period,BILQZ,False,0.6548043270718387
+where could I send some feedback about a service?,where could i send some feedback about a service,FEEDBACK,review,BILP,False,0.6757907642795866
+can ushow me ur refund policy,can ushow me ur refund policy,REFUND,check_refund_policy,BIQ,False,0.6398414976962974
+i dont know what to do to order a product,i dont know what to do to order a product,ORDER,place_order,BLQ,False,0.6280242055584782
+"I do not want the item I purchased, can I cancel the order?",i do not want the item i purchased can i cancel the order,ORDER,cancel_order,BCEILN,False,0.3953372404603464
+is it possible toi chat with somebody?,is it possible toi chat with somebody,CONTACT,contact_human_agent,BILZ,False,0.5876600936099754
+order cancelation,order cancelation,ORDER,cancel_order,BK,False,0.4148292251793336
+ihave a question about my pin recovery,ihave a question about my pin recovery,ACCOUNT,recover_password,BLQZ,False,0.636722118164705
+I espect a goddamn reimbursement of {{Currency Symbol}}{{Refund Amount}},i espect a goddamn reimbursement of ph_currency_symbol ph_refund_amount,REFUND,track_refund,BLWZ,True,0.6697956818317174
+open a premium acount for my dad,open a premium acount for my dad,ACCOUNT,create_account,BLZ,False,0.6656196192565553
+modify information on {{Account Category}} account,modify information on ph_account_category account,ACCOUNT,edit_account,BKL,True,0.6661617287883079
+could you tell me about the options for shipping?,could you tell me about the options for shipping,DELIVERY,delivery_options,BILP,False,0.6618464086727375
+"I have to earn a damn product , how could I do it?",i have to earn a damn product how could i do it,ORDER,place_order,BCILPWZ,False,0.5164004483090281
+I need to leave some fedeback about a product,i need to leave some fedeback about a product,FEEDBACK,review,BLZ,False,0.5465700649542358
+i aint registered yet help me opening an {{Account Type}} account,i aint registered yet help me opening an ph_account_type account,ACCOUNT,create_account,BCLQZ,True,0.5445408157564353
+wanna  use the premium profile help me,wanna use the premium profile help me,ACCOUNT,switch_account,BCLQZ,False,0.6992977694883624
+customer support number,customer support number,CONTACT,contact_customer_service,BL,False,0.52881148666245
+I do not know how I can list the goddamn payment methods,i do not know how i can list the goddamn payment methods,PAYMENT,check_payment_methods,BELW,False,0.6423792735806594
+I want help speaking to goddamn customer service,i want help speaking to goddamn customer service,CONTACT,contact_customer_service,BLW,False,0.666362218447063
+I do not know how I can enter another shipping address,i do not know how i can enter another shipping address,SHIPPING,set_up_shipping_address,BEL,False,0.697342278120551
+i do not know what to do toreset the pwd of my user,i do not know what to do toreset the pwd of my user,ACCOUNT,recover_password,BELQZ,False,0.6675587701763311
+subscribe tothe corporate newsletter,subscribe tothe corporate newsletter,SUBSCRIPTION,newsletter_subscription,BLZ,False,0.6299308902896104
+i have a problem entering a secondary shipping address,i have a problem entering a secondary shipping address,SHIPPING,set_up_shipping_address,BLQ,False,0.6473940881176796
+how could I edit my goddamn account?,how could i edit my goddamn account,ACCOUNT,edit_account,BIPW,False,0.5366642392937068
+i do not know what to do to earn an item,i do not know what to do to earn an item,ORDER,place_order,BELQ,False,0.6977745409596229
+can you help me reporting a payment problem?,can you help me reporting a payment problem,PAYMENT,payment_issue,BIL,False,0.5079080569321491
+error modifying  delivery address,error modifying delivery address,SHIPPING,change_shipping_address,BKLZ,False,0.6052968801846484
+i want assistance canceling the newslettersubscription,i want assistance canceling the newslettersubscription,SUBSCRIPTION,newsletter_subscription,BLQZ,False,0.563296696671428
+can you help me restoring the password of my account?,can you help me restoring the password of my account,ACCOUNT,recover_password,BIL,False,0.6862916104752397
+"my card was declined, inform of an error with payments",my card was declined inform of an error with payments,PAYMENT,payment_issue,BCLM,False,0.6859754011406503
+where to retrievethe pwd of my account?,where to retrievethe pwd of my account,ACCOUNT,recover_password,BILQZ,False,0.5978899318182371
+"I want to locate my bill #85632, I need help",i want to locate my bill 85632 i need help,INVOICE,check_invoice,BCL,False,0.6268721710767835
+editing data on standard account,editing data on standard account,ACCOUNT,edit_account,BL,False,0.6976946281855312
+i have got to ceck ur money back guarantee i need help,i have got to ceck ur money back guarantee i need help,REFUND,check_refund_policy,BCLQZ,False,0.5663784037909061
+changing to gold account,changing to gold account,ACCOUNT,switch_account,BKL,False,0.6913377419014843
+where to change to the standard accout,where to change to the standard accout,ACCOUNT,switch_account,BILQZ,False,0.602726817835144
+I need to see what fucking delivery options I have,i need to see what fucking delivery options i have,DELIVERY,delivery_options,BLMW,False,0.5936266400077737
+reimbursing {{Refund Amount}} dollars,reimbursing ph_refund_amount dollars,REFUND,get_refund,BKLM,True,0.5305696261876682
+update information on {{Account Category}} account,update information on ph_account_category account,ACCOUNT,edit_account,BKL,True,0.6832619505151748
+i dont know what i have to doto get refunds of my money,i dont know what i have to doto get refunds of my money,REFUND,get_refund,BMQZ,False,0.6643514540139732
+"I cannot remember my PIN, help me recovering it",i cannot remember my pin help me recovering it,ACCOUNT,recover_password,BCEL,False,0.41086648687348004
+how can I switch an article of purchase {{Order Number}}?,how can i switch an article of purchase ph_order_number,ORDER,change_order,BIL,True,0.6551993089005356
+opdn {{Account Category}} account,opdn ph_account_category account,ACCOUNT,create_account,BKLZ,True,0.5243660162197388
+i dont have a {{Account Category}} account eyt i need to sign up,i dont have a ph_account_category account eyt i need to sign up,ACCOUNT,create_account,BCLNQZ,True,0.3917692051588596
+where can I check if there is anything enw on the refund?,where can i check if there is anything enw on the refund,REFUND,track_refund,BIZ,False,0.6424811705020794
+I don't know how to check the bloody shipping options,i don't know how to check the bloody shipping options,DELIVERY,delivery_options,BLW,False,0.4607525028452846
+i do not know what to do to obtain a goddamn refund of money,i do not know what to do to obtain a goddamn refund of money,REFUND,get_refund,BELQW,False,0.5934482206580741
+where do I look for the invoice #12588?,where do i look for the invoice 12588,INVOICE,check_invoice,BIL,False,0.6995178094465911
+where to see what delivery options uoffer,where to see what delivery options uoffer,DELIVERY,delivery_options,BILMQ,False,0.6331663505863807
+I would like to know more about the options for shipment,i would like to know more about the options for shipment,DELIVERY,delivery_options,BLP,False,0.6564229474044462
+shipping address issue,shipping address issue,SHIPPING,set_up_shipping_address,BK,False,0.5127921286392231
+wanna swap a product of purchase {{Order Number}} can uhelp me,wanna swap a product of purchase ph_order_number can uhelp me,ORDER,change_order,BCILQ,True,0.601865077059493
+I have to check the payment optiins,i have to check the payment optiins,PAYMENT,check_payment_methods,BLZ,False,0.6639655569267919
+issue entering the shipping address,issue entering the shipping address,SHIPPING,set_up_shipping_address,BL,False,0.6515300287261806
+how tolodge a customer complaint,how tolodge a customer complaint,FEEDBACK,complaint,BILQZ,False,0.6948425193496701
+i want help writing a comment for a serrvice,i want help writing a comment for a serrvice,FEEDBACK,review,BLQZ,False,0.6857316821915184
+can you tell me what payment methods you accept?,can you tell me what payment methods you accept,PAYMENT,check_payment_methods,BI,False,0.670982003130419
+how can i get information about a freemium account deletion,how can i get information about a freemium account deletion,ACCOUNT,delete_account,BILQ,False,0.692344080158256
+I am waitig for a damn reimbursement of {{Refund Amount}} dollars,i am waitig for a damn reimbursement of ph_refund_amount dollars,REFUND,track_refund,BLWZ,True,0.6020553389401755
+what do I need to do to request a rebate?,what do i need to do to request a rebate,REFUND,get_refund,BIL,False,0.6961876193291512
+help me check what goddamn shipping options are available,help me check what goddamn shipping options are available,DELIVERY,delivery_options,BLMW,False,0.6396256813537499
+I don't know what to do ti see my invoice from {{Person Name}},i don't know what to do ti see my invoice from ph_person_name,INVOICE,check_invoice,BLZ,True,0.630837640514253
+I don't know how I can earn a few of your article,i don't know how i can earn a few of your article,ORDER,place_order,BLM,False,0.6430810284591822
+i dont kow how to retrieve my profile key,i dont kow how to retrieve my profile key,ACCOUNT,recover_password,BLQZ,False,0.5286172513688787
+help restoring the password of my user account,help restoring the password of my user account,ACCOUNT,recover_password,BL,False,0.6583055517193345
+do you have a e-mail to leave feedback about your services?,do you have a e mail to leave feedback about your services,FEEDBACK,review,BILZ,False,0.6738362349796794
+I have an issue correcting my damn delivery address,i have an issue correcting my damn delivery address,SHIPPING,change_shipping_address,BLW,False,0.454062328631786
+"my goddamn delivery address has changed, change it",my goddamn delivery address has changed change it,SHIPPING,change_shipping_address,BCLW,False,0.6524878426340314
+i have to find the biol #12588 how to do it,i have to find the biol 12588 how to do it,INVOICE,check_invoice,BCILQZ,False,0.46367329414324393
+can you help me restore my profile pass ?,can you help me restore my profile pass,ACCOUNT,recover_password,BILQZ,False,0.6868627282986802
+i have got to file an complaint,i have got to file an complaint,FEEDBACK,complaint,BQZ,False,0.48461034493562505
+tell me more about shipping period,tell me more about shipping period,DELIVERY,delivery_period,BL,False,0.6425601699945115
+howcan i receive a reimbursement,howcan i receive a reimbursement,REFUND,get_refund,BILQZ,False,0.522420766177639
+wanna file a consumer complaint aganst ur organization,wanna file a consumer complaint aganst ur organization,FEEDBACK,complaint,BLQZ,False,0.6841605517767501
+switch to  {{Account Type}} account,switch to ph_account_type account,ACCOUNT,switch_account,BKZ,True,0.6797887369590572
+i want assistance requesting rebates,i want assistance requesting rebates,REFUND,get_refund,BLMQ,False,0.6383691759240979
+need asistance to modify purchase {{Order Number}},need asistance to modify purchase ph_order_number,ORDER,change_order,BLQZ,True,0.6067584121360675
+refunding {{Refund Amount}}  dollars,refunding ph_refund_amount dollars,REFUND,get_refund,BKMZ,True,0.5305696261876682
+"I need to write an opinion about an service, how to do it?",i need to write an opinion about an service how to do it,FEEDBACK,review,BCILZ,False,0.6501834408484309
+I try to see what hours customer service aailable is,i try to see what hours customer service aailable is,CONTACT,contact_customer_service,BLZ,False,0.6246326616187756
+open a standard acocunt,open a standard acocunt,ACCOUNT,create_account,BLZ,False,0.6875611605571904
+"I am not registered, can you help me create a {{Account Type}} account?",i am not registered can you help me create a ph_account_type account,ACCOUNT,create_account,BCEIL,True,0.6710768924056705
+i do not know wht i have to do to check the bill #37777,i do not know wht i have to do to check the bill 37777,INVOICE,check_invoice,BELQZ,False,0.6861957431906079
+"I would like to purchase several products, will you help me?",i would like to purchase several products will you help me,ORDER,place_order,BCILMP,False,0.6051136725272664
+updating {{Account Category}} accojnt,updating ph_account_category accojnt,ACCOUNT,edit_account,BKLZ,True,0.48778093269353473
+I need assistance informing of bloody registration issues,i need assistance informing of bloody registration issues,ACCOUNT,registration_problems,BLMW,False,0.5681447838440216
+using gold account,using gold account,ACCOUNT,switch_account,BK,False,0.6258667508268578
+correct information on platinum account,correct information on platinum account,ACCOUNT,edit_account,BKL,False,0.6654136421791349
+I have a question about opening freemium accounts,i have a question about opening freemium accounts,ACCOUNT,create_account,BLM,False,0.6505876188368183
+I want assistance to check hte ETA of order {{Order Number}},i want assistance to check hte eta of order ph_order_number,ORDER,track_order,BZ,True,0.6238414712364855
+can you help me buy a product?,can you help me buy a product,ORDER,place_order,BIL,False,0.651860171802107
+modifying details on pro account,modifying details on pro account,ACCOUNT,edit_account,BKLM,False,0.6914687732355566
+ho do i get a refund,ho do i get a refund,REFUND,get_refund,BIQZ,False,0.6344067362486352
+editdata on pro account,editdata on pro account,ACCOUNT,edit_account,BKLZ,False,0.6611512698900806
+change to {{Account Category}} acount,change to ph_account_category acount,ACCOUNT,switch_account,BKLZ,True,0.5512462885409859
+i dont know what i have to do to look for my invoicr #37777,i dont know what i have to do to look for my invoicr 37777,INVOICE,check_invoice,BLQZ,False,0.6462054336879951
+want help talking to someone,want help talking to someone,CONTACT,contact_human_agent,BLQ,False,0.6831627331577217
+seeing withdrawal charges,seeing withdrawal charges,CANCEL,check_cancellation_fee,BLM,False,0.6273174629246322
+is it possible to edit my user details?,is it possible to edit my user details,ACCOUNT,edit_account,BILM,False,0.5648308748773291
+withrdawal penalty,withrdawal penalty,CANCEL,check_cancellation_fee,BLZ,False,0.5401288223590313
+i cannot rettrieve my damn user pass,i cannot rettrieve my damn user pass,ACCOUNT,recover_password,BELNQWZ,False,0.49760791846436886
+I cannot restore my user account pwd,i cannot restore my user account pwd,ACCOUNT,recover_password,BELNQ,False,0.6917637126191442
+what do I need to do to get my goddamn bill from {{Person Name}}?,what do i need to do to get my goddamn bill from ph_person_name,INVOICE,get_invoice,BILW,True,0.650307613079773
+need assistance changing the details on my profile,need assistance changing the details on my profile,ACCOUNT,edit_account,BLMQ,False,0.5806968966500383
+I do not know how to write a review about your products,i do not know how to write a review about your products,FEEDBACK,review,BEL,False,0.6800441354302854
+can you help me purchase some articles?,can you help me purchase some articles,ORDER,place_order,BILM,False,0.6386664737966595
+I want information about modifying order {{Order Number}},i want information about modifying order ph_order_number,ORDER,change_order,BL,True,0.6796548092044573
+i have put the old address by mistkae help me modifying it,i have put the old address by mistkae help me modifying it,SHIPPING,change_shipping_address,BCLQZ,False,0.6476440049919829
+speak with operator,speak with operator,CONTACT,contact_human_agent,BKL,False,0.5698177309027815
+trouble submitting anther shipping address,trouble submitting anther shipping address,SHIPPING,set_up_shipping_address,BLZ,False,0.6829774904046797
+"the new delivery address is invalid, what should I do?",the new delivery address is invalid what should i do,SHIPPING,set_up_shipping_address,BCIL,False,0.5822768560319895
+I don't know how I can check the fucking withdrawal charges,i don't know how i can check the fucking withdrawal charges,CANCEL,check_cancellation_fee,BLMW,False,0.6908243853735448
+help me opening a new goddamn {{Account Type}} acconut,help me opening a new goddamn ph_account_type acconut,ACCOUNT,create_account,BLWZ,True,0.41962092471246004
+seeing termination penalties,seeing termination penalties,CANCEL,check_cancellation_fee,BLM,False,0.6363394994038875
+can you shlw me the termination charges?,can you shlw me the termination charges,CANCEL,check_cancellation_fee,BILMZ,False,0.6907018895915787
+i do not want these article i try to cancel order {{Order Number}},i do not want these article i try to cancel order ph_order_number,ORDER,cancel_order,BCELNQZ,True,0.6222060133253527
+I want to know more about updating my address,i want to know more about updating my address,SHIPPING,change_shipping_address,BL,False,0.6450129476850088
+"I bought some product, I want to cancel order {{Order Number}}",i bought some product i want to cancel order ph_order_number,ORDER,cancel_order,BC,True,0.5700275164727652
+where could I file a damn claim against your business?,where could i file a damn claim against your business,FEEDBACK,complaint,BILPW,False,0.631979302406182
+my experience with ur brand was awful make a claim,my experience with ur brand was awful make a claim,FEEDBACK,complaint,BCLQ,False,0.6035612900221651
+I am trying to swap some goddamn items of purchase {{Order Number}},i am trying to swap some goddamn items of purchase ph_order_number,ORDER,change_order,BLMW,True,0.6828216879447793
+would it be possible to lolok for my bill #12588,would it be possible to lolok for my bill 12588,INVOICE,check_invoice,BILPQZ,False,0.6376469747870246
+there is a problem modifying the shipping address,there is a problem modifying the shipping address,SHIPPING,change_shipping_address,BL,False,0.5631822882340721
+can you help me lodging a reclamation?,can you help me lodging a reclamation,FEEDBACK,complaint,BIL,False,0.6099480763284209
+"I do not understand you, can you help me to contact someone?",i do not understand you can you help me to contact someone,CONTACT,contact_human_agent,BCEIL,False,0.6746957626378457
+need to check wwhen my shipment is gonna arrive can uhelp me,need to check wwhen my shipment is gonna arrive can uhelp me,DELIVERY,delivery_period,BCILQZ,False,0.6554341847513157
+correct data on standard account,correct data on standard account,ACCOUNT,edit_account,BKL,False,0.6980728065876374
+change info on {{Account Category}} account,change info on ph_account_category account,ACCOUNT,edit_account,BKLQ,True,0.6900049928859253
+"I lost my bill #37777, will you mail it to me?",i lost my bill 37777 will you mail it to me,INVOICE,get_invoice,BCILP,False,0.6479359519110587
+how could I receive yoru goddamn newsletter?,how could i receive yoru goddamn newsletter,SUBSCRIPTION,newsletter_subscription,BILPWZ,False,0.5105667783229291
+I need assistance with opening a {{Account Type}} acount,i need assistance with opening a ph_account_type acount,ACCOUNT,create_account,BLZ,True,0.5622744445229257
+wanna locate purchase {{Order Number}} how could i do it,wanna locate purchase ph_order_number how could i do it,ORDER,track_order,BCILPQ,True,0.6055070574146659
+I need assistance talking with a fucking operator,i need assistance talking with a fucking operator,CONTACT,contact_human_agent,BLW,False,0.5661848345969204
+wanna get my bill{{Invoice Number}} can uhelp me,wanna get my bill ph_invoice_number can uhelp me,INVOICE,get_invoice,BCILQZ,True,0.6165728273667925
+wanna check how soon can i epect my delivery help me,wanna check how soon can i epect my delivery help me,DELIVERY,delivery_period,BCLQZ,False,0.6453878040494643
+ya have a section to send a comment for ur services,ya have a section to send a comment for ur services,FEEDBACK,review,BILQ,False,0.6876916396090051
+help me reset my PIN,help me reset my pin,ACCOUNT,recover_password,BL,False,0.6645107229521066
+Ihave an issue entering my shipping address,ihave an issue entering my shipping address,SHIPPING,set_up_shipping_address,BLZ,False,0.5649922327492194
+show me in what casescan i request my money back,show me in what casescan i request my money back,REFUND,check_refund_policy,BLQZ,False,0.6071457963531094
+"I am unhappy with your work, how do I lodge a reclamation?",i am unhappy with your work how do i lodge a reclamation,FEEDBACK,complaint,BCIL,False,0.6745686704111445
+support trying to update mh address,support trying to update mh address,SHIPPING,change_shipping_address,BLZ,False,0.6347652105921225
+help to leave damn feedback for ru products,help to leave damn feedback for ru products,FEEDBACK,review,BLQWZ,False,0.39745438007486594
+were can i submit some feedback for a product,were can i submit some feedback for a product,FEEDBACK,review,BILQZ,False,0.5453295262643577
+could I make a goddamn reclamation?,could i make a goddamn reclamation,FEEDBACK,complaint,BILPW,False,0.3685875354056303
+where can i get information about editing the address,where can i get information about editing the address,SHIPPING,change_shipping_address,BILQ,False,0.6369647595740424
+change information on gold account,change information on gold account,ACCOUNT,edit_account,BKL,False,0.667696919386071
+can ya tell me more about the newsletter subscription,can ya tell me more about the newsletter subscription,SUBSCRIPTION,newsletter_subscription,BILQ,False,0.6851018325638091
+I have troubles entering another delivery address,i have troubles entering another delivery address,SHIPPING,set_up_shipping_address,BLM,False,0.6792888317825287
+I need assistance buying a product,i need assistance buying a product,ORDER,place_order,BL,False,0.6835303269646466
+"I need to talk with customer support, how todo it?",i need to talk with customer support how todo it,CONTACT,contact_customer_service,BCILZ,False,0.5881547017591707
+i lost the invoices from {{Person Name}} can ya mail them to me,i lost the invoices from ph_person_name can ya mail them to me,INVOICE,get_invoice,BCILMQ,True,0.6483751632449104
+correct order370795561790,correct order370795561790,ORDER,change_order,BKLZ,False,0.5563022214135667
+i want assistance to use th {{Account Type}} profile,i want assistance to use th ph_account_type profile,ACCOUNT,switch_account,BLQZ,True,0.6360857734492603
+where do I correct my address?,where do i correct my address,SHIPPING,change_shipping_address,BIL,False,0.6773273017843369
+I am having sign-up errors,i am having sign up errors,ACCOUNT,registration_problems,BELM,False,0.4860362611645175
+I need someone,i need someone,CONTACT,contact_human_agent,BL,False,0.48461390569927526
+wanna cange an item of order {{Order Number}} how could i do it,wanna cange an item of order ph_order_number how could i do it,ORDER,change_order,BCIPQZ,True,0.5737696714291132
+I want assistance seeing the bloody cancellation fee,i want assistance seeing the bloody cancellation fee,CANCEL,check_cancellation_fee,BLW,False,0.5504163072161689
+assistance leaving my feedback for your services,assistance leaving my feedback for your services,FEEDBACK,review,BL,False,0.6945778289141104
+"I have to check your payment methods, how do I do it?",i have to check your payment methods how do i do it,PAYMENT,check_payment_methods,BCIL,False,0.641971737344306
+opdn freemium account,opdn freemium account,ACCOUNT,create_account,BKLZ,False,0.49905838161840677
+where can i order an article,where can i order an article,ORDER,place_order,BILQ,False,0.6476297120268643
+whta do i need to do to change to the damn gold account,whta do i need to do to change to the damn gold account,ACCOUNT,switch_account,BILQWZ,False,0.6293709944349741
+"I need to earn some articles, how can I do it?",i need to earn some articles how can i do it,ORDER,place_order,BCILM,False,0.6966671084742169
+I have an issue with my registration,i have an issue with my registration,ACCOUNT,registration_problems,B,False,0.5926969899315897
+would it be possible to retrieve my user account access key?,would it be possible to retrieve my user account access key,ACCOUNT,recover_password,BILP,False,0.5648269020792117
+I want to see how soon can I expect the goddamn package,i want to see how soon can i expect the goddamn package,DELIVERY,delivery_period,BLW,False,0.6742527048819889
+I don't know what I haveto do to speak with customer service,i don't know what i haveto do to speak with customer service,CONTACT,contact_customer_service,BLZ,False,0.5849196469442344
+cancel pro account,cancel pro account,ACCOUNT,delete_account,BKL,False,0.6479352617803251
+edit account,edit account,ACCOUNT,edit_account,BK,False,0.47421261917516616
+help me get a refund of my moneyu,help me get a refund of my moneyu,REFUND,get_refund,BZ,False,0.6658772029963713
+swithcing to platinum account,swithcing to platinum account,ACCOUNT,switch_account,BKZ,False,0.5871087321458058
+I am trying to earn several items,i am trying to earn several items,ORDER,place_order,BLM,False,0.6754163221386849
+I can't aford order {{Order Number}},i can't aford order ph_order_number,ORDER,cancel_order,BLNZ,True,0.6065856265116716
+uhave an address to leave feedback about ur company,uhave an address to leave feedback about ur company,FEEDBACK,review,BILQ,False,0.6407341659103187
+wanna locate the ivoice from {{Person Name}} can i get some help,wanna locate the ivoice from ph_person_name can i get some help,INVOICE,check_invoice,BCILQZ,True,0.625471691474068
+"I need to edit my goddamn user, could I get some help?",i need to edit my goddamn user could i get some help,ACCOUNT,edit_account,BCIPW,False,0.5453741733037389
+"I cannot remember the key of my profile, help me recover it",i cannot remember the key of my profile help me recover it,ACCOUNT,recover_password,BCEL,False,0.45639887678623403
+can you help me buying a fucking article?,can you help me buying a fucking article,ORDER,place_order,BILW,False,0.5103968038060454
+I want assistance deleting a gold account,i want assistance deleting a gold account,ACCOUNT,delete_account,BL,False,0.6398726114630597
+see early exit penalty,see early exit penalty,CANCEL,check_cancellation_fee,BKL,False,0.6844796403656348
+need to change some of my user details how to do it,need to change some of my user details how to do it,ACCOUNT,edit_account,BCILMQ,False,0.5391318170373322
+how can I contact cusomer support?,how can i contact cusomer support,CONTACT,contact_customer_service,BILZ,False,0.5789804683177676
+I need help to earn several producst,i need help to earn several producst,ORDER,place_order,BLMZ,False,0.6966869524244067
+help me request damn restitutions of money,help me request damn restitutions of money,REFUND,get_refund,BLMW,False,0.5813954623233448
+is it possible to set up a damn different delivery address?,is it possible to set up a damn different delivery address,SHIPPING,set_up_shipping_address,BILW,False,0.5692047175810904
+is it possible to se the cancellation fee?,is it possible to se the cancellation fee,CANCEL,check_cancellation_fee,BILZ,False,0.5061898065396362
+i lost bill #12588 could ya mail it to me,i lost bill 12588 could ya mail it to me,INVOICE,get_invoice,BCILPQ,False,0.6187712980225202
+can ya help me receive rebates,can ya help me receive rebates,REFUND,get_refund,BILMQ,False,0.652375462781869
+I want assistnace setting up a secondary shipping address,i want assistnace setting up a secondary shipping address,SHIPPING,set_up_shipping_address,BLZ,False,0.657646843570234
+i dont know how i can reset my profile pin code,i dont know how i can reset my profile pin code,ACCOUNT,recover_password,BLQ,False,0.6771340545309973
+I need help receiving the fucking corporate newsletter,i need help receiving the fucking corporate newsletter,SUBSCRIPTION,newsletter_subscription,BLW,False,0.6989798683604691
+can i order frlm {{Delivery City}},can i order frlm ph_delivery_city,DELIVERY,delivery_options,BIQSZ,True,0.5397613476184469
+I am trying to list your payment modalities,i am trying to list your payment modalities,PAYMENT,check_payment_methods,BL,False,0.653345721488446
+help to solve troubles with online paymnets,help to solve troubles with online paymnets,PAYMENT,payment_issue,BLMZ,False,0.6077414135294029
+assistance earning some of ur article,assistance earning some of ur article,ORDER,place_order,BLMQ,False,0.4817353577402743
+wanna submit feedback for ur services help me,wanna submit feedback for ur services help me,FEEDBACK,review,BCLQ,False,0.5355205162073472
+need assistance receiving rebates of my money,need assistance receiving rebates of my money,REFUND,get_refund,BLMQ,False,0.615765906101047
+can you give me information about the PIN code reset?,can you give me information about the pin code reset,ACCOUNT,recover_password,BIL,False,0.5746304512594869
+help me leaving a comment for ur company,help me leaving a comment for ur company,FEEDBACK,review,BLQ,False,0.6598998281514344
+I do not know how I can recover my profile access key,i do not know how i can recover my profile access key,ACCOUNT,recover_password,BEL,False,0.6606772824815741
+need help submitting feedback for yor services,need help submitting feedback for yor services,FEEDBACK,review,BLQZ,False,0.5365027903698283
+"I have not signed up yet, how to create a {{Account Type}} account?",i have not signed up yet how to create a ph_account_type account,ACCOUNT,create_account,BCEIL,True,0.6294836367408827
+modifying gold account,modifying gold account,ACCOUNT,edit_account,BKL,False,0.5807785739207513
+I don't know how I could file a goddamn customer claim,i don't know how i could file a goddamn customer claim,FEEDBACK,complaint,BLPW,False,0.6327631207862648
+how can i get information about creating a {{Account Type}} account,how can i get information about creating a ph_account_type account,ACCOUNT,create_account,BIQ,True,0.6655997943018728
+help buying some products,help buying some products,ORDER,place_order,BLM,False,0.6790792869172182
+i want help talking with an assistat,i want help talking with an assistat,CONTACT,contact_human_agent,BLQZ,False,0.6446468022540416
+wanna inform of a damn signup problem could uhelp me,wanna inform of a damn signup problem could uhelp me,ACCOUNT,registration_problems,BCILPQW,False,0.42542632792699764
+need to set the damn delivery address up how can i  do it,need to set the damn delivery address up how can i do it,SHIPPING,set_up_shipping_address,BCILQWZ,False,0.6153937702754302
+would ig be possible to order some bloody articles?,would ig be possible to order some bloody articles,ORDER,place_order,BILMPWZ,False,0.4902267947266993
+i mised some items in purchase {{Order Number}} can i add them,i mised some items in purchase ph_order_number can i add them,ORDER,change_order,BCILMQZ,True,0.46519854959242485
+"I have got to see the delivery methods, can I get some help?",i have got to see the delivery methods can i get some help,DELIVERY,delivery_options,BCIL,False,0.5725218000056956
+modifying information on platinum account,modifying information on platinum account,ACCOUNT,edit_account,BKL,False,0.679399551256274
+I need to check how long the goddamn reimbursements take,i need to check how long the goddamn reimbursements take,REFUND,check_refund_policy,BLW,False,0.6068484463235946
+what do I have to do to sign up to your damn newsletter?,what do i have to do to sign up to your damn newsletter,SUBSCRIPTION,newsletter_subscription,BILW,False,0.677494232995614
+could you tell me more about creating a platinum account?,could you tell me more about creating a platinum account,ACCOUNT,create_account,BIP,False,0.6075456078818008
+wanna contact an assistant,wanna contact an assistant,CONTACT,contact_human_agent,BLQ,False,0.6589192034077032
+can i sde the termination fee,can i sde the termination fee,CANCEL,check_cancellation_fee,BILQZ,False,0.6699594706694588
+problems with a goddamn address update,problems with a goddamn address update,SHIPPING,change_shipping_address,BLMW,False,0.4912507955010239
+there are errors submitting the new shipping address,there are errors submitting the new shipping address,SHIPPING,set_up_shipping_address,BLM,False,0.6297848598078676
+could uhlep me to check how soon can i expect the damn order,could uhlep me to check how soon can i expect the damn order,DELIVERY,delivery_period,BILPQWZ,False,0.6021836066180495
+editing data on pro account,editing data on pro account,ACCOUNT,edit_account,BL,False,0.6905241725101563
+changing information on gold account,changing information on gold account,ACCOUNT,edit_account,BKL,False,0.6683273440006734
+where do I purchase several products?,where do i purchase several products,ORDER,place_order,BILM,False,0.6787185132025846
+I'd likke to locate the bill #85632,i'd likke to locate the bill 85632,INVOICE,check_invoice,BLPQZ,False,0.6791092291177782
+"I can't afford this item, I try to cancel order {{Order Number}}",i can't afford this item i try to cancel order ph_order_number,ORDER,cancel_order,BCLN,True,0.6700841837916207
+can you help me cancelling the bloody purchase I made?,can you help me cancelling the bloody purchase i made,ORDER,cancel_order,BILW,False,0.6100910951264095
+i cannot make a  payment where do i report an error,i cannot make a payment where do i report an error,PAYMENT,payment_issue,BCEILQZ,False,0.562964192931275
+show me my restitution status,show me my restitution status,REFUND,track_refund,BL,False,0.5854287846796442
+i have got to lodge a reclamaion i need help,i have got to lodge a reclamaion i need help,FEEDBACK,complaint,BCLQZ,False,0.5089573998844528
+i dont know what i need to do to cancel a premium accounnt,i dont know what i need to do to cancel a premium accounnt,ACCOUNT,delete_account,BLQZ,False,0.6081222300116851
+I need assistance to obtain a goddamn rebate of money,i need assistance to obtain a goddamn rebate of money,REFUND,get_refund,BLW,False,0.5631380870535796
+i cant switch to the premium account,i cant switch to the premium account,ACCOUNT,switch_account,BNQ,False,0.6892596579491065
+assistance earning a damn product,assistance earning a damn product,ORDER,place_order,BLW,False,0.605985135986156
+ohw to cancel order {{Order Number}},ohw to cancel order ph_order_number,ORDER,cancel_order,BIQZ,True,0.6213730611832671
+show me the early exit penalty,show me the early exit penalty,CANCEL,check_cancellation_fee,BL,False,0.6976901809382314
+need assistance submitting a shipping address,need assistance submitting a shipping address,SHIPPING,set_up_shipping_address,BLQ,False,0.5851061724478971
+can you help me to delete the platinum account?,can you help me to delete the platinum account,ACCOUNT,delete_account,BIL,False,0.5673030632783723
+"I have to report a sign-up issue, can you help me?",i have to report a sign up issue can you help me,ACCOUNT,registration_problems,BCIL,False,0.6525465421261987
+are service charges reimbursable?,are service charges reimbursable,REFUND,check_refund_policy,BIL,False,0.4728299558563555
+where do I retrieve my profile pwd?,where do i retrieve my profile pwd,ACCOUNT,recover_password,BILQ,False,0.6132681988197226
+"I would like to enter my shipping address , how to do it?",i would like to enter my shipping address how to do it,SHIPPING,set_up_shipping_address,BCILPZ,False,0.645840470998427
+"I cannot sign up, I need to notify of a registration problem",i cannot sign up i need to notify of a registration problem,ACCOUNT,registration_problems,BCELN,False,0.6718340675878343
+need to talk to customer service will ya helpme,need to talk to customer service will ya helpme,CONTACT,contact_customer_service,BCILPQZ,False,0.548169950816513
+"I cannot make a payment, I want help to report a problem",i cannot make a payment i want help to report a problem,PAYMENT,payment_issue,BCEL,False,0.5368692999522033
+I don't know what to do t report issues with online payment,i don't know what to do t report issues with online payment,PAYMENT,payment_issue,BLMZ,False,0.6733848136923164
+"I am unhappy with your work, how to make a customer claim?",i am unhappy with your work how to make a customer claim,FEEDBACK,complaint,BCIL,False,0.6704307148295338
+i have to purchase some damn products how can i do it,i have to purchase some damn products how can i do it,ORDER,place_order,BCILMQW,False,0.49321136020717177
+do uhave a free damn no to talk to customer service,do uhave a free damn no to talk to customer service,CONTACT,contact_customer_service,BILQWZ,False,0.6381863760014375
+want assistance writing a review about a service,want assistance writing a review about a service,FEEDBACK,review,BLQ,False,0.6100750115868665
+I expect a damn rebate of {{Refund Amount}} dollars,i expect a damn rebate of ph_refund_amount dollars,REFUND,track_refund,BLW,True,0.6631783913655949
+update data on standard account,update data on standard account,ACCOUNT,edit_account,BKL,False,0.6896258483572087
+can uhelp me to call customre assistance,can uhelp me to call customre assistance,CONTACT,contact_customer_service,BILQZ,False,0.473430500763494
+assistance chatting  with a live agent,assistance chatting with a live agent,CONTACT,contact_human_agent,BLZ,False,0.6802603122056261
+want help checking in wht situations can i request refunds,want help checking in wht situations can i request refunds,REFUND,check_refund_policy,BLQZ,False,0.6881550171505639
+"I would like to list the payment methods, how to do it?",i would like to list the payment methods how to do it,PAYMENT,check_payment_methods,BCILP,False,0.6808114467817719
+can i check thew status of my newsletter subscription,can i check thew status of my newsletter subscription,SUBSCRIPTION,newsletter_subscription,BILQZ,False,0.6702494586356087
+help em to report an issue with payment,help em to report an issue with payment,PAYMENT,payment_issue,BZ,False,0.6632502348035391
+where can i check themethods for shipment,where can i check themethods for shipment,DELIVERY,delivery_options,BILQZ,False,0.5300217907349905
+assistance lodging a customer claim,assistance lodging a customer claim,FEEDBACK,complaint,BL,False,0.6243509616076659
+I want help solving an issue with online payment,i want help solving an issue with online payment,PAYMENT,payment_issue,BL,False,0.6236283064697687
+want help making an reclamation against your organization,want help making an reclamation against your organization,FEEDBACK,complaint,BLQZ,False,0.6580902299217442
+I want help reporting sign-up errors,i want help reporting sign up errors,ACCOUNT,registration_problems,BLM,False,0.6706201592194246
+what do i have to do to update my deliverey address,what do i have to do to update my deliverey address,SHIPPING,change_shipping_address,BILQZ,False,0.6606688019853268
+"I need to cancel a {{Account Type}} account, could you help me?",i need to cancel a ph_account_type account could you help me,ACCOUNT,delete_account,BCILP,True,0.6663580848500651
+"I lost the access key of my user profile, help to recover it",i lost the access key of my user profile help to recover it,ACCOUNT,recover_password,BCL,False,0.6470928309173497
+send me my invoice from {{Person Name}},send me my invoice from ph_person_name,INVOICE,get_invoice,BL,True,0.699631295239808
+i have to speak to an human agent,i have to speak to an human agent,CONTACT,contact_human_agent,BLQZ,False,0.5835731693045453
+could you help me lodge a customer reclamation?,could you help me lodge a customer reclamation,FEEDBACK,complaint,BILP,False,0.6999558594407393
+wluld you give me information about the key retrieval?,wluld you give me information about the key retrieval,ACCOUNT,recover_password,BILPZ,False,0.6254133428177413
+want assistance to reporta payment error,want assistance to reporta payment error,PAYMENT,payment_issue,BLQZ,False,0.5369999858818394
+want help tyo modify my shipping address,want help tyo modify my shipping address,SHIPPING,change_shipping_address,BLQZ,False,0.5288498397544188
+correcting details on gold account,correcting details on gold account,ACCOUNT,edit_account,BKLM,False,0.6861975979528546
+where do I check my last purchase estimated time of arrival?,where do i check my last purchase estimated time of arrival,ORDER,track_order,BIL,False,0.5896208223859584
+I need help to close a {{Account Category}} account,i need help to close a ph_account_category account,ACCOUNT,delete_account,BL,True,0.6838045230571816
+hlw do I add several products to purchase {{Order Number}}?,hlw do i add several products to purchase ph_order_number,ORDER,change_order,BILMZ,True,0.5661931920107421
+"I want to write a review about your products, how to do it?",i want to write a review about your products how to do it,FEEDBACK,review,BCIL,False,0.6738008372166022
+i want assistance trying to change ym shipping address,i want assistance trying to change ym shipping address,SHIPPING,change_shipping_address,BLQZ,False,0.6640262184537336
+when am i getting a reimbursement,when am i getting a reimbursement,REFUND,get_refund,BILQ,False,0.6918204747265406
+i ahve got to find the bloody bill from {{Person Name}} help me,i ahve got to find the bloody bill from ph_person_name help me,INVOICE,check_invoice,BCLQWZ,True,0.5561270038396913
+i want supports trying to correct the address,i want supports trying to correct the address,SHIPPING,change_shipping_address,BLMQ,False,0.6334648193493239
+I do not knowwhat to do to give a quick look at bill #12588,i do not knowwhat to do to give a quick look at bill 12588,INVOICE,check_invoice,BELZ,False,0.6595393619990222
+"someone has stolen my PIN code, how could I retrieve it?",someone has stolen my pin code how could i retrieve it,ACCOUNT,recover_password,BCILPV,False,0.5255505435462863
+i need assistance seeing my refund current status,i need assistance seeing my refund current status,REFUND,track_refund,BLQ,False,0.6681049260491748
+edit platinum account,edit platinum account,ACCOUNT,edit_account,BKL,False,0.57388632370643
+I need information about the removal of my platinum account,i need information about the removal of my platinum account,ACCOUNT,delete_account,BL,False,0.6987129426835597
+"I cannot pay, where canI report problems with payment?",i cannot pay where cani report problems with payment,PAYMENT,payment_issue,BCEILMZ,False,0.5971970191153299
+changing data on freemium account,changing data on freemium account,ACCOUNT,edit_account,BL,False,0.6891725212881794
+i call to leave some feedack,i call to leave some feedack,FEEDBACK,review,BLQZ,False,0.5667593627751776
+assistance with a delivery address change,assistance with a delivery address change,SHIPPING,change_shipping_address,BL,False,0.49724072494851335
+can you help me get my invoice #85632?,can you help me get my invoice 85632,INVOICE,get_invoice,BI,False,0.6602059344306328
+I do not know what to do to retrieve the PIN of my user,i do not know what to do to retrieve the pin of my user,ACCOUNT,recover_password,BEL,False,0.6768248290790387
+I need help submitting my feedback for your company,i need help submitting my feedback for your company,FEEDBACK,review,BL,False,0.6131484187743632
+I don't know how I can cntact someone,i don't know how i can cntact someone,CONTACT,contact_human_agent,BLZ,False,0.470599172989845
+can ya help me to inform of an problem with payment,can ya help me to inform of an problem with payment,PAYMENT,payment_issue,BILQZ,False,0.6263812396329435
+I cannot cancel my subscription ti your newsletter,i cannot cancel my subscription ti your newsletter,SUBSCRIPTION,newsletter_subscription,BELZ,False,0.5948426336569703
+where do i retrieve my profile key,where do i retrieve my profile key,ACCOUNT,recover_password,BILQ,False,0.6421230413285786
+I want to download the nivoice from {{Person Name}},i want to download the nivoice from ph_person_name,INVOICE,get_invoice,BLZ,True,0.5884411196218426
+wanna leave goddamn feedback about ur services,wanna leave goddamn feedback about ur services,FEEDBACK,review,BLQW,False,0.5146193104514902
+i do not know how i can leave a damn comment for ur peoducts,i do not know how i can leave a damn comment for ur peoducts,FEEDBACK,review,BELQWZ,False,0.605161336484185
+wanna leave feedback,wanna leave feedback,FEEDBACK,review,BLQ,False,0.5576844241381343
+track refund,track refund,REFUND,track_refund,BK,False,0.4706664293214269
+"I don't have a bloody standard account, can I open one?",i don't have a bloody standard account can i open one,ACCOUNT,create_account,BCILNW,False,0.5602845451172102
+help making a customer reclamation against your organization,help making a customer reclamation against your organization,FEEDBACK,complaint,BL,False,0.6538880397398249
+reimbursing {{Refund Amount}} ddollars,reimbursing ph_refund_amount ddollars,REFUND,get_refund,BKLMZ,True,0.6610983967813132
+need assistance to find the fucking invoices from {{Person Name}},need assistance to find the fucking invoices from ph_person_name,INVOICE,check_invoice,BMQW,True,0.6357559892525442
+help solving a payment problem,help solving a payment problem,PAYMENT,payment_issue,BL,False,0.693535911296697
+there are issues trying to update the goddamn address,there are issues trying to update the goddamn address,SHIPPING,change_shipping_address,BLMW,False,0.5766259494261687
+could ya help me to check the termination fee,could ya help me to check the termination fee,CANCEL,check_cancellation_fee,BILPQ,False,0.6897275371295323
+what do I have to do to talk with cusromer support?,what do i have to do to talk with cusromer support,CONTACT,contact_customer_service,BILZ,False,0.6765028358146403
+i do not know how i acn look for the bills from {{Person Name}},i do not know how i acn look for the bills from ph_person_name,INVOICE,check_invoice,BELMQZ,True,0.6565848269063695
+I have to talkwith customer support,i have to talkwith customer support,CONTACT,contact_customer_service,BLZ,False,0.687868936052926
+how do I edit my address?,how do i edit my address,SHIPPING,change_shipping_address,BIL,False,0.6036744937256895
+show me under which circumstances can I ask to be reimbursed,show me under which circumstances can i ask to be reimbursed,REFUND,check_refund_policy,BL,False,0.6891358933619723
+how can i submit some feedback abot ur company,how can i submit some feedback abot ur company,FEEDBACK,review,BILQZ,False,0.6696286211454683
+i cannot poay for purchase {{Order Number}},i cannot poay for purchase ph_order_number,ORDER,cancel_order,BELNQZ,True,0.6910681798589753
+I want asisstance to speak with a person,i want asisstance to speak with a person,CONTACT,contact_human_agent,BLZ,False,0.6616234395066165
+where do I se what hours I can reach customer assistance?,where do i se what hours i can reach customer assistance,CONTACT,contact_customer_service,BILZ,False,0.6694099389947403
+i need assistancenotifying of a goddamn issue with payment,i need assistancenotifying of a goddamn issue with payment,PAYMENT,payment_issue,BLQWZ,False,0.6998470926026039
+I cannot add a fucking product to order {{Order Number}},i cannot add a fucking product to order ph_order_number,ORDER,change_order,BELNW,True,0.5633472824217317
+pudate {{Account Type}} account,pudate ph_account_type account,ACCOUNT,edit_account,BKLZ,True,0.5886068903629457
+make order,make order,ORDER,place_order,BK,False,0.4039206329836889
+I need help checking th cancellation fees,i need help checking th cancellation fees,CANCEL,check_cancellation_fee,BMZ,False,0.5152482975998878
+need assistance canceling my subscription to ure newsletter,need assistance canceling my subscription to ure newsletter,SUBSCRIPTION,newsletter_subscription,BLQZ,False,0.6907556669288626
+"I need to see my invoice #12588, how can I do it?",i need to see my invoice 12588 how can i do it,INVOICE,check_invoice,BCIL,False,0.601089802408828
+wanna swap an item of order732201349959 i need help,wanna swap an item of order732201349959 i need help,ORDER,change_order,BCLQZ,False,0.5690058511160372
+"I am looking for the shipping period, where can I find it?",i am looking for the shipping period where can i find it,DELIVERY,delivery_period,BCEIL,False,0.6444124242327263
+can uhelp me modifying the details included on my profile,can uhelp me modifying the details included on my profile,ACCOUNT,edit_account,BILMQ,False,0.6660376639787764
+"I purchased some damn product, help me cancel order {{Order Number}}",i purchased some damn product help me cancel order ph_order_number,ORDER,cancel_order,BCLW,True,0.5568064652827367
+need to modify my personal data can uhelp me,need to modify my personal data can uhelp me,ACCOUNT,edit_account,BCILQ,False,0.6038932594093044
+need help seeing my rebate status,need help seeing my rebate status,REFUND,track_refund,BLQ,False,0.5387304805289607
+I need help tracking the restitution,i need help tracking the restitution,REFUND,track_refund,BL,False,0.6446978359157421
+clsoe gold account,clsoe gold account,ACCOUNT,delete_account,BKLZ,False,0.47120403540715344
+need ot cancel purchase {{Order Number}},need ot cancel purchase ph_order_number,ORDER,cancel_order,BLQZ,True,0.6908909166740267
+"I need to speak with fucking customer assistance, help me",i need to speak with fucking customer assistance help me,CONTACT,contact_customer_service,BCLW,False,0.5497634715065365
+I want supports correcting my shipping address,i want supports correcting my shipping address,SHIPPING,change_shipping_address,BLM,False,0.562469733566223
+"I want to set up the delivery address, how could I do it?",i want to set up the delivery address how could i do it,SHIPPING,set_up_shipping_address,BCILP,False,0.6951028736147925
+need help regadring my sign-up,need help regadring my sign up,ACCOUNT,registration_problems,BLQZ,False,0.6035401528079123
+i cant make payments notify of issujes,i cant make payments notify of issujes,PAYMENT,payment_issue,BCLMQZ,False,0.6262648737466839
+assistance to list your fucking accepted payment modalities,assistance to list your fucking accepted payment modalities,PAYMENT,check_payment_methods,BLW,False,0.6137048213432336
+"I need to change my user info, how can I do it?",i need to change my user info how can i do it,ACCOUNT,edit_account,BCILQ,False,0.6477721624470119
+have problems with the lost PIN code,have problems with the lost pin code,ACCOUNT,recover_password,BLMQ,False,0.6732864560249896
+could I track my damn reimbursement?,could i track my damn reimbursement,REFUND,track_refund,BILPW,False,0.5899398984060337
+can you help me restoring myPIN code?,can you help me restoring mypin code,ACCOUNT,recover_password,BILZ,False,0.4466082260421123
+"I have submitted a wrong shippingh address, update it",i have submitted a wrong shippingh address update it,SHIPPING,change_shipping_address,BCLZ,False,0.5749255838627155
+"I have got to download the invoice #37777, how can I do it?",i have got to download the invoice 37777 how can i do it,INVOICE,get_invoice,BCIL,False,0.69553015491692
+uhave a method to leave an opinion about ur services,uhave a method to leave an opinion about ur services,FEEDBACK,review,BILQ,False,0.5783419333832849
+"I would like to write a review, help me",i would like to write a review help me,FEEDBACK,review,BCLP,False,0.6453387247361669
+I would like to speak with goddamn customer  assistance,i would like to speak with goddamn customer assistance,CONTACT,contact_customer_service,BLPWZ,False,0.5064723620949427
+i want assistance reporfting an error with signup,i want assistance reporfting an error with signup,ACCOUNT,registration_problems,BLQZ,False,0.6484464106182629
+updating pro account,updating pro account,ACCOUNT,edit_account,BKL,False,0.6297762607819309
+I need help to write a review for a product,i need help to write a review for a product,FEEDBACK,review,BL,False,0.6929452854414143
+can ya help me ordering something,can ya help me ordering something,ORDER,place_order,BILQ,False,0.5771705491210408
+"I lost my PIN code, I want assistance retrieving it",i lost my pin code i want assistance retrieving it,ACCOUNT,recover_password,BCL,False,0.46257402078807536
+ETA of oorder {{Order Number}},eta of oorder ph_order_number,ORDER,track_order,BKLQZ,True,0.531733493578291
+i do not know how ican delete my freemium account,i do not know how ican delete my freemium account,ACCOUNT,delete_account,BELQZ,False,0.46939589928634134
+can you help me change my shipping address ?,can you help me change my shipping address,SHIPPING,change_shipping_address,BIZ,False,0.6332983469616155
+I want information about my lost password,i want information about my lost password,ACCOUNT,recover_password,BL,False,0.6454708652902166
+wanna leave a comment how do i do it,wanna leave a comment how do i do it,FEEDBACK,review,BCILQ,False,0.46353005823651905
+modifying data on platinum account,modifying data on platinum account,ACCOUNT,edit_account,BL,False,0.6974593539294589
+need help listinmg ur damn payment options,need help listinmg ur damn payment options,PAYMENT,check_payment_methods,BLQWZ,False,0.4828926711577788
+I do not know what I have to do ot buy several items,i do not know what i have to do ot buy several items,ORDER,place_order,BEMZ,False,0.6788523116105877
+using platinum account,using platinum account,ACCOUNT,switch_account,BK,False,0.6393319996958076
+need to submit a new shipping adress,need to submit a new shipping adress,SHIPPING,set_up_shipping_address,BLQZ,False,0.5659157560715377
+i have got to reeport issues with signup,i have got to reeport issues with signup,ACCOUNT,registration_problems,BLMQZ,False,0.6981497497644235
+"I have to open a gold account, how do I do it?",i have to open a gold account how do i do it,ACCOUNT,create_account,BCIL,False,0.6324426645904666
+how could I get information about a pro account deletion?,how could i get information about a pro account deletion,ACCOUNT,delete_account,BILP,False,0.6585799441063807
+wanna see ur money back poolicy how do i do it,wanna see ur money back poolicy how do i do it,REFUND,check_refund_policy,BCILQZ,False,0.6445367027837352
+i need assistance cancelling uprchase {{Order Number}},i need assistance cancelling uprchase ph_order_number,ORDER,cancel_order,BLQZ,True,0.5070487746611336
+where could i obtain compensations of money,where could i obtain compensations of money,REFUND,get_refund,BILMPQ,False,0.6823818778667916
+could you help me notifying of problems with a signup?,could you help me notifying of problems with a signup,ACCOUNT,registration_problems,BILMP,False,0.690433324851407
+where can I buy a product?,where can i buy a product,ORDER,place_order,BIL,False,0.6010345699724062
+i cant see order {{Order Number}} goddamn current satus,i cant see order ph_order_number goddamn current satus,ORDER,track_order,BLNQWZ,True,0.5751828128510905
+"I have paid {{Currency Symbol}}{{Refund Amount}} for a product, I want mydamn reimbursement",i have paid ph_currency_symbol ph_refund_amount for a product i want mydamn reimbursement,REFUND,get_refund,BCELMVWZ,True,0.6738801920350767
+can I see in what cases can I request an reimbursement?,can i see in what cases can i request an reimbursement,REFUND,check_refund_policy,BILZ,False,0.6934024519284513
+contact somebodh,contact somebodh,CONTACT,contact_human_agent,BLZ,False,0.4685021025411606
+could ya help  me to report a payment problem,could ya help me to report a payment problem,PAYMENT,payment_issue,BILPQZ,False,0.6895601507811466
+I am experiencing an issue with the signup,i am experiencing an issue with the signup,ACCOUNT,registration_problems,BEL,False,0.6782228123412739
+need help to pseak with an agent,need help to pseak with an agent,CONTACT,contact_human_agent,BLQZ,False,0.5581456099040651
+I want help to see what bloody payment options are accepted,i want help to see what bloody payment options are accepted,PAYMENT,check_payment_methods,BLW,False,0.6707417051422218
+i cant create an account were can i report a sign-up problem,i cant create an account were can i report a sign up problem,ACCOUNT,registration_problems,BCILNQZ,False,0.48004282111404023
+I'm extremely unhapp with ur services help to make a claim,i'm extremely unhapp with ur services help to make a claim,FEEDBACK,complaint,BCLQZ,False,0.5252382193014227
+need to check the withdrawal penalty will uhelp me,need to check the withdrawal penalty will uhelp me,CANCEL,check_cancellation_fee,BCILPQ,False,0.5959996105318374
+hve a question about the password recovery,hve a question about the password recovery,ACCOUNT,recover_password,BLQZ,False,0.6275404884712007
+"I can't find the cancellation fees, will you help me?",i can't find the cancellation fees will you help me,CANCEL,check_cancellation_fee,BCIMP,False,0.6546131870589367
+i need assistance toacquire several products,i need assistance toacquire several products,ORDER,place_order,BLMQZ,False,0.6907375874698976
+where do I unsubscribe from the newsletter?,where do i unsubscribe from the newsletter,SUBSCRIPTION,newsletter_subscription,BIL,False,0.6712623660221748
+transferring to operator,transferring to operator,CONTACT,contact_human_agent,BL,False,0.6343500599271842
+I don't know how I can check the ETA of order732201349959,i don't know how i can check the eta of order732201349959,ORDER,track_order,BZ,False,0.6933340630564658
+where can I find information about an address update?,where can i find information about an address update,SHIPPING,change_shipping_address,BIL,False,0.6657362652995754
+I need to list th payment methods,i need to list th payment methods,PAYMENT,check_payment_methods,BLZ,False,0.5403788942665676
+the eperience with ya was bad help me to lodge a reclamation,the eperience with ya was bad help me to lodge a reclamation,FEEDBACK,complaint,BCLQZ,False,0.4397691566009293
+I have a problem submitting a different delivery address,i have a problem submitting a different delivery address,SHIPPING,set_up_shipping_address,BL,False,0.684084934240756
+i do not know what to do to file a complaint,i do not know what to do to file a complaint,FEEDBACK,complaint,BEQ,False,0.6759883969181905
+i dont know what i have to do to submit my delivery address,i dont know what i have to do to submit my delivery address,SHIPPING,set_up_shipping_address,BLQ,False,0.6939300615737178
+wanna reeive restitutions of my money,wanna reeive restitutions of my money,REFUND,get_refund,BLMQZ,False,0.6400517166009319
+"someone has stolen my user PIN code , how can I reset it?",someone has stolen my user pin code how can i reset it,ACCOUNT,recover_password,BCILVZ,False,0.5767789848715013
+"I am not registered, I want assistance opening a {{Account Type}} accont",i am not registered i want assistance opening a ph_account_type accont,ACCOUNT,create_account,BCELZ,True,0.5134856266668254
+is it possible to ask for an rebate of my money,is it possible to ask for an rebate of my money,REFUND,get_refund,BILQZ,False,0.6477067565435504
+seeing bil #00108,seeing bil 00108,INVOICE,check_invoice,BKLZ,False,0.3878136621379104
+where to sign up to the newsleter,where to sign up to the newsleter,SUBSCRIPTION,newsletter_subscription,BILQZ,False,0.5735504281413778
+edit standard account,edit standard account,ACCOUNT,edit_account,BKL,False,0.6153149368435941
+where can i edit the shipping address,where can i edit the shipping address,SHIPPING,change_shipping_address,BILQ,False,0.5877900416327272
+cancel freemium acount,cancel freemium acount,ACCOUNT,delete_account,BKLZ,False,0.6201605037049873
+assistance checking what hours i can reach customre service,assistance checking what hours i can reach customre service,CONTACT,contact_customer_service,BLQZ,False,0.6113105331285271
+assistance with hcanging order {{Order Number}},assistance with hcanging order ph_order_number,ORDER,change_order,BZ,True,0.6718103670790578
+"I want to download invoice #85632, can you help me?",i want to download invoice 85632 can you help me,INVOICE,get_invoice,BCIL,False,0.6843758219955809
+help to buy an few of your product,help to buy an few of your product,ORDER,place_order,BLMZ,False,0.5904003550779182
+what do i have to do to edit my goddamn profile,what do i have to do to edit my goddamn profile,ACCOUNT,edit_account,BILQW,False,0.4825025105493135
+I want assistance to look for invoice #85632,i want assistance to look for invoice 85632,INVOICE,check_invoice,BL,False,0.683454443889317
+how to purchase an item?,how to purchase an item,ORDER,place_order,BIL,False,0.6946891083627482
+where do I correct the fucking shipping address?,where do i correct the fucking shipping address,SHIPPING,change_shipping_address,BILW,False,0.46594624732581363
+I do not know what to do to ask for refunds,i do not know what to do to ask for refunds,REFUND,get_refund,BELM,False,0.6829918740406362
+could you help me cancelling the standard account?,could you help me cancelling the standard account,ACCOUNT,delete_account,BILP,False,0.6590412632709337
+check how long reinbursements usually take,check how long reinbursements usually take,REFUND,check_refund_policy,BLZ,False,0.6428557735693804
+how acn I chat with somebody?,how acn i chat with somebody,CONTACT,contact_human_agent,BILZ,False,0.5656503822302292
+wanna modify my user account how do i do it,wanna modify my user account how do i do it,ACCOUNT,edit_account,BCILQ,False,0.4572007916956311
+get invoices,get invoices,INVOICE,get_invoice,BKM,False,0.6059022040556428
+can you show me the rebate current status?,can you show me the rebate current status,REFUND,track_refund,BIL,False,0.6752639294974788
+could I retrieve my user account password?,could i retrieve my user account password,ACCOUNT,recover_password,BILP,False,0.6673782291269422
+could I set up the shipping address?,could i set up the shipping address,SHIPPING,set_up_shipping_address,BILP,False,0.6985226265078686
+editing details on freemium account,editing details on freemium account,ACCOUNT,edit_account,BKLM,False,0.6845982166751368
+I do not know how I can make a bloody reclamation,i do not know how i can make a bloody reclamation,FEEDBACK,complaint,BELW,False,0.6327728982368903
+assistnace cancelling order {{Order Number}},assistnace cancelling order ph_order_number,ORDER,cancel_order,BZ,True,0.686643319091846
+wanna know more about a shipping address update,wanna know more about a shipping address update,SHIPPING,change_shipping_address,BLQ,False,0.6360650123602571
+I cannot submit a different delivery addrdss,i cannot submit a different delivery addrdss,SHIPPING,set_up_shipping_address,BELZ,False,0.6842021782676985
+want help to enter my secondary shipping address,want help to enter my secondary shipping address,SHIPPING,set_up_shipping_address,BLQ,False,0.6950869809874103
+how long does the shipping take,how long does the shipping take,DELIVERY,delivery_period,BILQ,False,0.5585069356011938
+modify information on premium account,modify information on premium account,ACCOUNT,edit_account,BKL,False,0.6638381706662431
+ohw to contact a person?,ohw to contact a person,CONTACT,contact_human_agent,BILZ,False,0.6635760342832666
+I can't correct my bloody shipping address,i can't correct my bloody shipping address,SHIPPING,change_shipping_address,BLW,False,0.5235366820201683
+i dont use mystandard account i try to delete it,i dont use mystandard account i try to delete it,ACCOUNT,delete_account,BCLQZ,False,0.5894656667567548
+is it possible to edit the bloody deliveryaddress,is it possible to edit the bloody deliveryaddress,SHIPPING,change_shipping_address,BILQWZ,False,0.5598446435172365
+i dont know what i need to doto create a {{Account Type}} account,i dont know what i need to doto create a ph_account_type account,ACCOUNT,create_account,BLQZ,True,0.551829323188778
+i dont knwo what to do to get damn refunds,i dont knwo what to do to get damn refunds,REFUND,get_refund,BMQWZ,False,0.3827762333348881
+help me reset my use pin,help me reset my use pin,ACCOUNT,recover_password,BLQZ,False,0.5847247804627521
+do you have a section to submit some feedback for a service?,do you have a section to submit some feedback for a service,FEEDBACK,review,BI,False,0.6708557562027585
+wanna see hte eta of order {{Order Number}} help me,wanna see hte eta of order ph_order_number help me,ORDER,track_order,BCLQZ,True,0.5466124721937394
+I call to leave a comment about your products,i call to leave a comment about your products,FEEDBACK,review,BL,False,0.68179807673372
+assistance buying several of your product,assistance buying several of your product,ORDER,place_order,BLM,False,0.6383425615017888
+where do i lodge an consumer claim,where do i lodge an consumer claim,FEEDBACK,complaint,BILQZ,False,0.690500216930821
+I want help to ask for an rebate of money,i want help to ask for an rebate of money,REFUND,get_refund,BLZ,False,0.6277788590847234
+i want help finding my invoice from {{Person Name}},i want help finding my invoice from ph_person_name,INVOICE,check_invoice,BLQ,True,0.5694766525176689
+assistance looking for my invoices from {{Person Name}},assistance looking for my invoices from ph_person_name,INVOICE,check_invoice,BLM,True,0.6306574168898592
+wanna submit feedback for ur company can i get somehelp,wanna submit feedback for ur company can i get somehelp,FEEDBACK,review,BCILQZ,False,0.529870644550397
+I have a trouble correcting the address,i have a trouble correcting the address,SHIPPING,change_shipping_address,BL,False,0.5860281292672151
+why I cannot enter an different shipping address valid,why i cannot enter an different shipping address valid,SHIPPING,set_up_shipping_address,BELZ,False,0.684045963389696
+help me see the damn early exit fee,help me see the damn early exit fee,CANCEL,check_cancellation_fee,BLW,False,0.6306104438141991
+I can't submit my delivery dadress,i can't submit my delivery dadress,SHIPPING,set_up_shipping_address,BLZ,False,0.6405704391900775
+reimburse {{Currency Symbol}}{{Refund Amount}},reimburse ph_currency_symbol ph_refund_amount,REFUND,get_refund,BKLM,True,0.504302966565807
+assistance to shop some of ur article,assistance to shop some of ur article,ORDER,place_order,BLMQ,False,0.6731472171341165
+"someone has stolen my PIN code, could you help me reset it?",someone has stolen my pin code could you help me reset it,ACCOUNT,recover_password,BCILPV,False,0.527059041765713
+want help shopping some items,want help shopping some items,ORDER,place_order,BLMQ,False,0.6345049297020673
+i need help to use the platinum progile,i need help to use the platinum progile,ACCOUNT,switch_account,BLQZ,False,0.6830333154994933
+can uhelp me to check my invoice #00108,can uhelp me to check my invoice 00108,INVOICE,check_invoice,BIQ,False,0.5870408977606351
+how to checkur goddamn money back guarantee,how to checkur goddamn money back guarantee,REFUND,check_refund_policy,BILQWZ,False,0.5982561964454324
+could you give me information about the shipment methods?,could you give me information about the shipment methods,DELIVERY,delivery_options,BILP,False,0.6368221547832013
+how do I receive your newsletter?,how do i receive your newsletter,SUBSCRIPTION,newsletter_subscription,BIL,False,0.646378563911977
+need to use the fucking {{Account Category}} profile can i get some hepl,need to use the fucking ph_account_category profile can i get some hepl,ACCOUNT,switch_account,BCILQWZ,True,0.5934091667672681
+could ya help me get a rebate of money,could ya help me get a rebate of money,REFUND,get_refund,BILPQ,False,0.6243059938993567
+how do I notify of payment problems?,how do i notify of payment problems,PAYMENT,payment_issue,BILM,False,0.692206129801953
+would it be possible to close a {{Account Category}} cacount,would it be possible to close a ph_account_category cacount,ACCOUNT,delete_account,BILPQZ,True,0.6281850025869873
+I cannot recover my pwd,i cannot recover my pwd,ACCOUNT,recover_password,BELNQ,False,0.6323528396400985
+switching to premium account,switching to premium account,ACCOUNT,switch_account,BK,False,0.6413697946799535
+"I have to edit some of my user details, how to do it?",i have to edit some of my user details how to do it,ACCOUNT,edit_account,BCILM,False,0.642080935618151
+how do I lodge a damn consumer reclamation?,how do i lodge a damn consumer reclamation,FEEDBACK,complaint,BILW,False,0.5780825592669826
+can ya help me subscribing to ur company newsletter,can ya help me subscribing to ur company newsletter,SUBSCRIPTION,newsletter_subscription,BIQ,False,0.640194184459526
+where could I take a quick look at invokce #37777?,where could i take a quick look at invokce 37777,INVOICE,check_invoice,BIPZ,False,0.5675149134632137
+what is your money back guarantee?,what is your money back guarantee,REFUND,check_refund_policy,BIL,False,0.6726263139896185
+where to inform of a problem with fucking signup,where to inform of a problem with fucking signup,ACCOUNT,registration_problems,BILMQW,False,0.5964124896584951
+how do i locate my goddamn invoicesfrom {{Person Name}},how do i locate my goddamn invoicesfrom ph_person_name,INVOICE,check_invoice,BILMQWZ,True,0.5267185142408738
+I'm trying to obtain a rebat of money,i'm trying to obtain a rebat of money,REFUND,get_refund,BLQZ,False,0.601168839484556
+"I do not understand you, I awnt to talk with someone",i do not understand you i awnt to talk with someone,CONTACT,contact_human_agent,BCELZ,False,0.5750438858850805
+I don't know how I can ask for a reimbursement,i don't know how i can ask for a reimbursement,REFUND,get_refund,BL,False,0.6859769233243068
+updating info on freemium account,updating info on freemium account,ACCOUNT,edit_account,BKLQ,False,0.6837818167620211
+change shipping address,change shipping address,SHIPPING,change_shipping_address,BK,False,0.5771727319674038
+"I ordered some products, how to cancel purchase {{Order Number}}?",i ordered some products how to cancel purchase ph_order_number,ORDER,cancel_order,BCILM,True,0.5955027428900879
+my secondary delivery address isnt valid help me,my secondary delivery address isnt valid help me,SHIPPING,set_up_shipping_address,BCLQ,False,0.47680640255232426
+i do not know what to do to reset the password of my profile,i do not know what to do to reset the password of my profile,ACCOUNT,recover_password,BELQ,False,0.6813944351584611
+how can i close my freemium account,how can i close my freemium account,ACCOUNT,delete_account,BILQ,False,0.6503231310449346
+I have got to inform of fucking problems with payments,i have got to inform of fucking problems with payments,PAYMENT,payment_issue,BLMW,False,0.5669868911994316
+have a problem with my kiey reset,have a problem with my kiey reset,ACCOUNT,recover_password,BLQZ,False,0.6026305506628932
+could ya help me infofming of a sign-up issue,could ya help me infofming of a sign up issue,ACCOUNT,registration_problems,BILPQZ,False,0.674423095948905
+I do not know what to do to see the status of ordrr {{Order Number}},i do not know what to do to see the status of ordrr ph_order_number,ORDER,track_order,BELZ,True,0.6263375529606521
+wanna see order {{Order Number}} status help me,wanna see order ph_order_number status help me,ORDER,track_order,BCLQ,True,0.6922182097165648
+want help checking ohw soon can I expect my package,want help checking ohw soon can i expect my package,DELIVERY,delivery_period,BLQZ,False,0.6971889057769567
+i haqve got to check when my delivery is gonna arrive,i haqve got to check when my delivery is gonna arrive,DELIVERY,delivery_period,BQZ,False,0.6776378291476368
+i want help seeing what payment methods uaccept,i want help seeing what payment methods uaccept,PAYMENT,check_payment_methods,BLQ,False,0.6943573134834934
+could ya help me to report an isue with payment,could ya help me to report an isue with payment,PAYMENT,payment_issue,BIPQZ,False,0.5374684396518747
+need assistance subscribing tp the newsletter,need assistance subscribing tp the newsletter,SUBSCRIPTION,newsletter_subscription,BLQZ,False,0.5043180029606478
+need help editing m address,need help editing m address,SHIPPING,change_shipping_address,BLQZ,False,0.5832596680128105
+i bought something i wanna cancel order {{Order Number}},i bought something i wanna cancel order ph_order_number,ORDER,cancel_order,BCQ,True,0.5141587045846562
+can you tell me your allowed payment modalities?,can you tell me your allowed payment modalities,PAYMENT,check_payment_methods,BIL,False,0.6276381338836383
+do uhave a toll-free number to talk to customer assistance,do uhave a toll free number to talk to customer assistance,CONTACT,contact_customer_service,BILQ,False,0.6690554613712401
+open a premium acocunt,open a premium acocunt,ACCOUNT,create_account,BLZ,False,0.5682398336185777
+deleting pro account,deleting pro account,ACCOUNT,delete_account,BKL,False,0.4896489784333541
+I try to create a pro account for my daughter,i try to create a pro account for my daughter,ACCOUNT,create_account,BL,False,0.650799488696224
+I need assistance to get reimbursements,i need assistance to get reimbursements,REFUND,get_refund,BLM,False,0.6232685632667905
+could uhelp me to close my freemium account,could uhelp me to close my freemium account,ACCOUNT,delete_account,BILPQ,False,0.5723363445634362
+I want assistance earning some of your product,i want assistance earning some of your product,ORDER,place_order,BLM,False,0.642005276622253
+where can i see purchaes {{Order Number}} status,where can i see purchaes ph_order_number status,ORDER,track_order,BILQZ,True,0.5631014079800656
+how can I update my bloody address?,how can i update my bloody address,SHIPPING,change_shipping_address,BILW,False,0.614322387001
+removing pro account,removing pro account,ACCOUNT,delete_account,BKL,False,0.5959572123427843
+assistance correcting the damn data on my user account,assistance correcting the damn data on my user account,ACCOUNT,edit_account,BLW,False,0.5985014765565747
+i have errors submitting my enw delivery address,i have errors submitting my enw delivery address,SHIPPING,set_up_shipping_address,BLMQZ,False,0.5128354928279824
+speaking with assistant,speaking with assistant,CONTACT,contact_human_agent,BL,False,0.6396864679584677
+"I lost my user password, would it be possible to recover it?",i lost my user password would it be possible to recover it,ACCOUNT,recover_password,BCILP,False,0.5601306007130558
+I'm trying to find information about creating users,i'm trying to find information about creating users,ACCOUNT,create_account,BEMQ,False,0.612624112466282
+"I cannot register, how do I notify of signup errors?",i cannot register how do i notify of signup errors,ACCOUNT,registration_problems,BCEILMN,False,0.521943270277861
+i have troubles entering the new shipping address,i have troubles entering the new shipping address,SHIPPING,set_up_shipping_address,BLMQ,False,0.6466737130199726
+what are your available payment options?,what are your available payment options,PAYMENT,check_payment_methods,BIL,False,0.5743830053385153
+receiving rebate,receiving rebate,REFUND,get_refund,BKL,False,0.6133421254998012
+need help shopping a few of ur item,need help shopping a few of ur item,ORDER,place_order,BLMQ,False,0.5856294606980823
+can you help me see whzt payment options are allowed?,can you help me see whzt payment options are allowed,PAYMENT,check_payment_methods,BILZ,False,0.5958611521556016
+where could I list the goddamn accepted payment methods?,where could i list the goddamn accepted payment methods,PAYMENT,check_payment_methods,BILPW,False,0.5357703136613042
+I'm looking for the options for delivery can i get some help,i'm looking for the options for delivery can i get some help,DELIVERY,delivery_options,BCEIQ,False,0.5841752167892619
+needassistance to demand rebates,needassistance to demand rebates,REFUND,get_refund,BLMQZ,False,0.6541523929119779
+open another gold account,open another gold account,ACCOUNT,create_account,BKL,False,0.6039398874721235
+need to check in which cases can i request an reimbursement,need to check in which cases can i request an reimbursement,REFUND,check_refund_policy,BLQZ,False,0.6838296673871589
+where can I obtain refunds?,where can i obtain refunds,REFUND,get_refund,BILM,False,0.6564513816555492
+I want help to shop some bloody articles,i want help to shop some bloody articles,ORDER,place_order,BLMW,False,0.5769881311368116
+wanna list the payment modalities can ya help me,wanna list the payment modalities can ya help me,PAYMENT,check_payment_methods,BCILQ,False,0.6262609701044428
+I want help to leave a goddamn comment about your company,i want help to leave a goddamn comment about your company,FEEDBACK,review,BLW,False,0.6993371719872303
+where do i  obtain a reimbursement,where do i obtain a reimbursement,REFUND,get_refund,BILQZ,False,0.5551303738142265
+wanna see ur available payment metods i need assistance,wanna see ur available payment metods i need assistance,PAYMENT,check_payment_methods,BCLQZ,False,0.6816252341830968
+i made a mistake i wanna change purchase {{Order Number}},i made a mistake i wanna change purchase ph_order_number,ORDER,change_order,BCLQ,True,0.6547737702152554
+I do not know how to find my bill #12588,i do not know how to find my bill 12588,INVOICE,check_invoice,BEL,False,0.692219065971464
+updating details on standard account,updating details on standard account,ACCOUNT,edit_account,BKLM,False,0.6994904291189219
+i do not know how i can ask for rebates,i do not know how i can ask for rebates,REFUND,get_refund,BELMQ,False,0.6975651807163431
+want help to se the invoices from {{Person Name}},want help to se the invoices from ph_person_name,INVOICE,check_invoice,BLMQZ,True,0.5430218703909848
+I am looking for information about my pro account deletion,i am looking for information about my pro account deletion,ACCOUNT,delete_account,BEL,False,0.6622202648663783
+can you help me earning some items?,can you help me earning some items,ORDER,place_order,BILM,False,0.5805742809379686
+can you help me to edit my account?,can you help me to edit my account,ACCOUNT,edit_account,BI,False,0.6979507895863684
+I need help requeting a refund of money,i need help requeting a refund of money,REFUND,get_refund,BLZ,False,0.6984261683222336
+direct to me an operator,direct to me an operator,CONTACT,contact_human_agent,BL,False,0.658913847516286
+I want herlp to obtain reimbursements of money,i want herlp to obtain reimbursements of money,REFUND,get_refund,BLMZ,False,0.6794143959490462
+could I change to the goddamn standard account?,could i change to the goddamn standard account,ACCOUNT,switch_account,BILPW,False,0.622059995246849
+can you show me the early termination fee?,can you show me the early termination fee,CANCEL,check_cancellation_fee,BIL,False,0.6548321119193373
+need to correct the damn data on my user how do i do it,need to correct the damn data on my user how do i do it,ACCOUNT,edit_account,BCILQW,False,0.5677391049468797
+order 113542617735902current status,order 113542617735902current status,ORDER,track_order,BKLZ,False,0.5909495962354451
+I need assistance asking for compensations of money,i need assistance asking for compensations of money,REFUND,get_refund,BLM,False,0.6295417596230305
+modifying data on pro account,modifying data on pro account,ACCOUNT,edit_account,BL,False,0.6991483662138303
+could you help me unsubscribe from the corporate newsletter?,could you help me unsubscribe from the corporate newsletter,SUBSCRIPTION,newsletter_subscription,BILP,False,0.6936795135832097
+would it be possible to get a refund?,would it be possible to get a refund,REFUND,get_refund,BIP,False,0.681794625727522
+help with editing order {{Order Number}},help with editing order ph_order_number,ORDER,change_order,BL,True,0.6968750203111671
+wanna acquire an item how to do it,wanna acquire an item how to do it,ORDER,place_order,BCILQ,False,0.6243987510343162
+could you help me to acquire something?,could you help me to acquire something,ORDER,place_order,BILP,False,0.5959233831569247
+how do i check how son can i expect my item,how do i check how son can i expect my item,DELIVERY,delivery_period,BILQZ,False,0.6867215989413019
+can ya hepl me see when will my item arrive,can ya hepl me see when will my item arrive,DELIVERY,delivery_period,BILQZ,False,0.6298612540458789
+how to inform of a damn problem with online payments?,how to inform of a damn problem with online payments,PAYMENT,payment_issue,BILMW,False,0.6496255684214868
+I need assistance retrieving the damn PIN code of my profile,i need assistance retrieving the damn pin code of my profile,ACCOUNT,recover_password,BLW,False,0.5631875241389526
+where do I restore my PIN code?,where do i restore my pin code,ACCOUNT,recover_password,BIL,False,0.6490540782940419
+"I lost my user PIN, what do I have to do to reset it?",i lost my user pin what do i have to do to reset it,ACCOUNT,recover_password,BCIL,False,0.5631923805353009
+can you help me demanding a compensation of money?,can you help me demanding a compensation of money,REFUND,get_refund,BIL,False,0.5995918722031897
+need help with cfanceling order {{Order Number}},need help with cfanceling order ph_order_number,ORDER,cancel_order,BQZ,True,0.6834698898419587
+I have got to speak to a fucking person,i have got to speak to a fucking person,CONTACT,contact_human_agent,BLW,False,0.6312559952178596
+need to use the {{Account Type}} profioe can ya help me,need to use the ph_account_type profioe can ya help me,ACCOUNT,switch_account,BCILQZ,True,0.6908457353772721
+assistance buying several of ur item,assistance buying several of ur item,ORDER,place_order,BMQ,False,0.5291874249688271
+create {{Account Category}} accountfor wife,create ph_account_category accountfor wife,ACCOUNT,create_account,BKLZ,True,0.66373292462964
+when am i gonna get a reimbursement,when am i gonna get a reimbursement,REFUND,get_refund,BILQ,False,0.6242818885543086
+I need to ese the early exit fee,i need to ese the early exit fee,CANCEL,check_cancellation_fee,BLZ,False,0.5820038953287239
+change purchzse {{Order Number}},change purchzse ph_order_number,ORDER,change_order,BKLZ,True,0.6120676270880228
+"I cannot remember my damn profile key, how to restore it?",i cannot remember my damn profile key how to restore it,ACCOUNT,recover_password,BCEILW,False,0.494187107253365
+"I need to see the termination penalty, how can I do it?",i need to see the termination penalty how can i do it,CANCEL,check_cancellation_fee,BCIL,False,0.6810456586903024
+I want assistance seeing the options for shipping,i want assistance seeing the options for shipping,DELIVERY,delivery_options,BL,False,0.6970322266831744
+could you help me get compensations of my money?,could you help me get compensations of my money,REFUND,get_refund,BILMP,False,0.6288704566630635
+modifying information on pro account,modifying information on pro account,ACCOUNT,edit_account,BKL,False,0.681140141683422
+subscribing to newsletter,subscribing to newsletter,SUBSCRIPTION,newsletter_subscription,BL,False,0.6649070447414569
+I don't know how I can check the termination penalty,i don't know how i can check the termination penalty,CANCEL,check_cancellation_fee,BL,False,0.6771482970632733
+problem changing address,problem changing address,SHIPPING,change_shipping_address,BKL,False,0.6928073596488318
+what do i have todo to find invoice #37777,what do i have todo to find invoice 37777,INVOICE,check_invoice,BIQZ,False,0.6610249396619865
+assistance leaving a bloody opinion about a product,assistance leaving a bloody opinion about a product,FEEDBACK,review,BLW,False,0.5035722634647884
+edit details on {{Account Type}} account,edit details on ph_account_type account,ACCOUNT,edit_account,BKLM,True,0.6990408781162718
+cancel {{Account Category}} account,cancel ph_account_category account,ACCOUNT,delete_account,BKL,True,0.6704227091756605
+i cant see the compensation status,i cant see the compensation status,REFUND,track_refund,BLNQ,False,0.5716230352348322
+could i modify oredr {{Order Number}},could i modify oredr ph_order_number,ORDER,change_order,BILPQZ,True,0.515311930857942
+can I restore my password?,can i restore my password,ACCOUNT,recover_password,BIL,False,0.6695756556823241
+need to give a quick look at invoice #37777 how to do it,need to give a quick look at invoice 37777 how to do it,INVOICE,check_invoice,BCILQ,False,0.6981655072217666
+show me purchase {{Order Number}} status,show me purchase ph_order_number status,ORDER,track_order,BKL,True,0.6433615923965426
+i cant notify of signup errors,i cant notify of signup errors,ACCOUNT,registration_problems,BLMNQ,False,0.6030400265661635
+"I want to edit my fucking user, will you help me?",i want to edit my fucking user will you help me,ACCOUNT,edit_account,BCIPW,False,0.6585700986119136
+need to change several products of purchase113542617735902,need to change several products of purchase113542617735902,ORDER,change_order,BLMQZ,False,0.6572091518973895
+can uhelp me to contact customer service,can uhelp me to contact customer service,CONTACT,contact_customer_service,BIQ,False,0.6795746471743962
+problem with forgotten keys,problem with forgotten keys,ACCOUNT,recover_password,BLM,False,0.6200796036883655
+buying article,buying article,ORDER,place_order,BKL,False,0.5107665046422512
+need help ot recover the pin of my user,need help ot recover the pin of my user,ACCOUNT,recover_password,BLQZ,False,0.6892456353274016
+i cannot understand a word usay help me contact an operator,i cannot understand a word usay help me contact an operator,CONTACT,contact_human_agent,BCELQ,False,0.5754858840936559
+"I paid {{Currency Symbol}}{{Refund Amount}} for a product, I want my rebate",i paid ph_currency_symbol ph_refund_amount for a product i want my rebate,REFUND,get_refund,BCLM,True,0.6796871932786581
+where could I see your payment modalities?,where could i see your payment modalities,PAYMENT,check_payment_methods,BILP,False,0.6581718515209822
+i do notknow what to do to locate order {{Order Number}},i do notknow what to do to locate order ph_order_number,ORDER,track_order,BELQZ,True,0.6339230777260799
+I'm trying ot earn several articles,i'm trying ot earn several articles,ORDER,place_order,BLMQZ,False,0.6154289759733427
+how could i edmand a refund of my money,how could i edmand a refund of my money,REFUND,get_refund,BILPQZ,False,0.5996242069932368
+want help correcitng my shipping address,want help correcitng my shipping address,SHIPPING,change_shipping_address,BLQZ,False,0.6524881576106503
+can huelp me setting the secondary delivery address up,can huelp me setting the secondary delivery address up,SHIPPING,set_up_shipping_address,BILQZ,False,0.5925592154887439
+where can i get information about creating gold accounts,where can i get information about creating gold accounts,ACCOUNT,create_account,BIMQ,False,0.5926674268225894
+what do i need to do to change to hte {{Account Type}} account,what do i need to do to change to hte ph_account_type account,ACCOUNT,switch_account,BILQZ,True,0.6227049720576148
+help me to cancel my  last goddamn purchase,help me to cancel my last goddamn purchase,ORDER,cancel_order,BLWZ,False,0.470391303476737
+would it be possible to inform of errors with sign-up?,would it be possible to inform of errors with sign up,ACCOUNT,registration_problems,BILMP,False,0.6881288986551287
+update info on {{Account Type}} account,update info on ph_account_type account,ACCOUNT,edit_account,BKLQ,True,0.6944504977313761
+i awnt assistance submitting feedback about ur company,i awnt assistance submitting feedback about ur company,FEEDBACK,review,BLQZ,False,0.6081981205179912
+"I cannot remember my user PIN, I would like to restore it",i cannot remember my user pin i would like to restore it,ACCOUNT,recover_password,BCELP,False,0.6797432608067399
+updating information on gold account,updating information on gold account,ACCOUNT,edit_account,BKL,False,0.6781426536917483
+help me to see what payment paymnet modalities are available,help me to see what payment paymnet modalities are available,PAYMENT,check_payment_methods,BLZ,False,0.6169288684625583
+i do not know what i need to do to modify the address,i do not know what i need to do to modify the address,SHIPPING,change_shipping_address,BELQ,False,0.6468062759176696
+how can i inform of a payment problem,how can i inform of a payment problem,PAYMENT,payment_issue,BILQ,False,0.6933297085850801
+updating {{Account Category}} account,updating ph_account_category account,ACCOUNT,edit_account,BKL,True,0.5537329969387899
+is it possible to locate the bill #37777?,is it possible to locate the bill 37777,INVOICE,check_invoice,BIL,False,0.636774998544839
+"I want to check the bill from {{Person Name}}, could you help me?",i want to check the bill from ph_person_name could you help me,INVOICE,check_invoice,BCILP,True,0.6519979354864305
+"I need to see the methods for shipping, can I get some help?",i need to see the methods for shipping can i get some help,DELIVERY,delivery_options,BCIL,False,0.651393096092624
+can you help me correct my delivery address?,can you help me correct my delivery address,SHIPPING,change_shipping_address,BIL,False,0.6811174193223257
+how do I get restitutions of money?,how do i get restitutions of money,REFUND,get_refund,BILM,False,0.6505672140215291
+I don't want order {{Order Number}},i don't want order ph_order_number,ORDER,cancel_order,BN,True,0.6544743757351656
+i missed a fucking product in purchase {{Order Number}},i missed a fucking product in purchase ph_order_number,ORDER,change_order,BLQW,True,0.565487883744924
+correct info on freemium account,correct info on freemium account,ACCOUNT,edit_account,BKLQ,False,0.6792322808555902
+help me checking ur reimbursement policy,help me checking ur reimbursement policy,REFUND,check_refund_policy,BLQ,False,0.6460907919871378
+i have issues entering a delivery adrdess,i have issues entering a delivery adrdess,SHIPPING,set_up_shipping_address,BLMQZ,False,0.5539110639174514
+i do not know how i could speak to a damn person,i do not know how i could speak to a damn person,CONTACT,contact_human_agent,BELPQW,False,0.5329916409451774
+where do I demand a rebate ofb money?,where do i demand a rebate ofb money,REFUND,get_refund,BILZ,False,0.5846386796154316
+were do I report an issue with a registration?,were do i report an issue with a registration,ACCOUNT,registration_problems,BIZ,False,0.6146105469389342
+I need assistance buying an article,i need assistance buying an article,ORDER,place_order,BL,False,0.6801877196039788
+how to file an reclamation?,how to file an reclamation,FEEDBACK,complaint,BILZ,False,0.449132482291159
+I odn't know how I can look for my invoice #12588,i odn't know how i can look for my invoice 12588,INVOICE,check_invoice,BLZ,False,0.6048411492315611
+how can i report an trouble with payment,how can i report an trouble with payment,PAYMENT,payment_issue,BILQZ,False,0.6043884402917435
+want help buying a product,want help buying a product,ORDER,place_order,BLQ,False,0.6744876453459326
+i cant find the cancellation penalty,i cant find the cancellation penalty,CANCEL,check_cancellation_fee,BLQ,False,0.5793364438390514
+shipping addtess trouble,shipping addtess trouble,SHIPPING,set_up_shipping_address,BKLZ,False,0.3558164114836681
+i need help to getthe invoices from {{Person Name}},i need help to getthe invoices from ph_person_name,INVOICE,get_invoice,BMQZ,True,0.6754226721439418
+modify gold accunt,modify gold accunt,ACCOUNT,edit_account,BKLZ,False,0.6209030513135123
+updating data on gold account,updating data on gold account,ACCOUNT,edit_account,BL,False,0.6882437240054254
+I want help restoring my user account PIN,i want help restoring my user account pin,ACCOUNT,recover_password,BL,False,0.6633040449301919
+how can I check the refund current status?,how can i check the refund current status,REFUND,track_refund,BIL,False,0.6996663499467188
+"I cannot find the withdrawal charge, help me",i cannot find the withdrawal charge help me,CANCEL,check_cancellation_fee,BCEL,False,0.6059470481529269
+when am I obtaining a refund?,when am i obtaining a refund,REFUND,get_refund,BIL,False,0.5999265103202749
+can you direct to me a damn operator?,can you direct to me a damn operator,CONTACT,contact_human_agent,BILW,False,0.6335759849746586
+where to reoprt errors with signup?,where to reoprt errors with signup,ACCOUNT,registration_problems,BILMZ,False,0.46877446444186316
+using standard account,using standard account,ACCOUNT,switch_account,BK,False,0.6271664856265895
+update details on gold account,update details on gold account,ACCOUNT,edit_account,BKLM,False,0.678360412634891
+help me retsore my pass,help me retsore my pass,ACCOUNT,recover_password,BLQZ,False,0.6284243834886234
+I want assistance making a complaint against your business,i want assistance making a complaint against your business,FEEDBACK,complaint,BL,False,0.6590529293514356
+can you help me write an opinion about a product?,can you help me write an opinion about a product,FEEDBACK,review,BIL,False,0.6733302276665369
+I'm trying ot lodge a consumer complaint against ur company,i'm trying ot lodge a consumer complaint against ur company,FEEDBACK,complaint,BLQZ,False,0.6370669834016557
+I do not know how I can purchase a few of your article,i do not know how i can purchase a few of your article,ORDER,place_order,BELM,False,0.6731261525840885
+could uhelp me see my goddamn invoikces from {{Person Name}},could uhelp me see my goddamn invoikces from ph_person_name,INVOICE,check_invoice,BILMPQWZ,True,0.5200482644950023
+i dont know how i can report a trouble with payments,i dont know how i can report a trouble with payments,PAYMENT,payment_issue,BLMQ,False,0.6900520916106309
+what do I need to do to inform of isues with payments?,what do i need to do to inform of isues with payments,PAYMENT,payment_issue,BILMZ,False,0.5410034431917138
+"I want to see your payment modalities, can I get some help?",i want to see your payment modalities can i get some help,PAYMENT,check_payment_methods,BCIL,False,0.6679674176916826
+trackorder {{Order Number}},trackorder ph_order_number,ORDER,track_order,BKZ,True,0.3405339368893562
+I don't know what to do to ask for compensationsof my money,i don't know what to do to ask for compensationsof my money,REFUND,get_refund,BLMZ,False,0.6837153884045494
+i need help cancelling the company newsletter subsrciption,i need help cancelling the company newsletter subsrciption,SUBSCRIPTION,newsletter_subscription,BQZ,False,0.6826098798325928
+help restoring the password of my profile,help restoring the password of my profile,ACCOUNT,recover_password,BL,False,0.5898894279318289
+edit platinum accont,edit platinum accont,ACCOUNT,edit_account,BKLZ,False,0.5180597957629288
+is there a section to send an opinion for a service,is there a section to send an opinion for a service,FEEDBACK,review,BILQ,False,0.6485621727622192
+can ya help me check how long reimbursemenst take,can ya help me check how long reimbursemenst take,REFUND,check_refund_policy,BILQZ,False,0.5256135723674042
+i have to change ot the {{Account Type}} account how can i do it,i have to change ot the ph_account_type account how can i do it,ACCOUNT,switch_account,BCILQZ,True,0.6448444515895043
+I have an issue trying to change the delivery address,i have an issue trying to change the delivery address,SHIPPING,change_shipping_address,BL,False,0.6833651259999141
+i try to see the statuis of purchase {{Order Number}},i try to see the statuis of purchase ph_order_number,ORDER,track_order,BLQZ,True,0.641743976888764
+help me recovering my user profile access key,help me recovering my user profile access key,ACCOUNT,recover_password,BL,False,0.6920038564146228
+could i swap an iem of order {{Order Number}},could i swap an iem of order ph_order_number,ORDER,change_order,BILPQZ,True,0.6347047062177011
+"I need to unsubscribe from the fucking newsletter, help me",i need to unsubscribe from the fucking newsletter help me,SUBSCRIPTION,newsletter_subscription,BCLW,False,0.655034940887557
+i dont kno how to request a refund of my money,i dont kno how to request a refund of my money,REFUND,get_refund,BLQZ,False,0.6243456468732753
+can I delete some articles from order {{Order Number}}?,can i delete some articles from order ph_order_number,ORDER,change_order,BILM,True,0.6711310293435498
+I need help checking your available pamyent modalities,i need help checking your available pamyent modalities,PAYMENT,check_payment_methods,BLZ,False,0.5527081726857435
+help me asking for compensations,help me asking for compensations,REFUND,get_refund,BLM,False,0.5740658066248783
+cfan i check the cancellation fees,cfan i check the cancellation fees,CANCEL,check_cancellation_fee,BIMQZ,False,0.6447624475673736
+i dont know how i could track the rebate,i dont know how i could track the rebate,REFUND,track_refund,BLPQ,False,0.6950513829957863
+need assistance resetting my account pin code,need assistance resetting my account pin code,ACCOUNT,recover_password,BLQ,False,0.691632817769573
+i want information about a standard account removal,i want information about a standard account removal,ACCOUNT,delete_account,BLQ,False,0.5541373539984346
+how can I purchase several fucking items ?,how can i purchase several fucking items,ORDER,place_order,BILMWZ,False,0.5571726599796324
+I want assistance looking for my invoice #12588,i want assistance looking for my invoice 12588,INVOICE,check_invoice,BL,False,0.643973721618903
+I'd like to check the allowed payment options how do i do it,i'd like to check the allowed payment options how do i do it,PAYMENT,check_payment_methods,BCILPQ,False,0.6924809535518587
+I need help to demand a goddamn reimbursement,i need help to demand a goddamn reimbursement,REFUND,get_refund,BLW,False,0.6637480578651824
+i wan help to report payment problems,i wan help to report payment problems,PAYMENT,payment_issue,BLMQZ,False,0.6768323819015984
+i have to look for the bill from ten months ago,i have to look for the bill from ten months ago,INVOICE,check_invoice,BLMQ,False,0.6578881377909189
+i have got to get my goddamn bills from {{Person Name}},i have got to get my goddamn bills from ph_person_name,INVOICE,get_invoice,BLMQW,True,0.6479171992411364
+need to change several proucts of order {{Order Number}},need to change several proucts of order ph_order_number,ORDER,change_order,BLMQZ,True,0.5545573805568395
+i neee help solving problems with payments,i neee help solving problems with payments,PAYMENT,payment_issue,BLMQZ,False,0.5384613759051419
+lodging customer claim against ur company,lodging customer claim against ur company,FEEDBACK,complaint,BLQ,False,0.6348110944057076
+need assistance to write a review about ur copany,need assistance to write a review about ur copany,FEEDBACK,review,BLQZ,False,0.6619436471693281
+"I cannot pay, I want to notify of a trouble with payments",i cannot pay i want to notify of a trouble with payments,PAYMENT,payment_issue,BCELM,False,0.5867394495427216
+show me ur accepted payment methods,show me ur accepted payment methods,PAYMENT,check_payment_methods,BLQ,False,0.5937227334768984
+need to edit order113542617735902 how to do it,need to edit order113542617735902 how to do it,ORDER,change_order,BCILQZ,False,0.518890483105378
+"I would like to edit my goddamn account, I need help",i would like to edit my goddamn account i need help,ACCOUNT,edit_account,BCPW,False,0.5828648765196542
+how could I check the goddamn termination fee?,how could i check the goddamn termination fee,CANCEL,check_cancellation_fee,BILPW,False,0.6705826336045143
+"I want to leave a comment, how could I do it?",i want to leave a comment how could i do it,FEEDBACK,review,BCILP,False,0.6130873981608913
+help deleting some products from purchase {{Order Number}},help deleting some products from purchase ph_order_number,ORDER,change_order,BLM,True,0.5877140281263934
+I need assistance cancelling purcjase {{Order Number}},i need assistance cancelling purcjase ph_order_number,ORDER,cancel_order,BLZ,True,0.6026304014333422
+i aint registered can i create a {{Account Category}} account,i aint registered can i create a ph_account_category account,ACCOUNT,create_account,BCILQ,True,0.6168569117637414
+i want assistance to restore my goddamn account pin,i want assistance to restore my goddamn account pin,ACCOUNT,recover_password,BLQW,False,0.6025802225115049
+I want information about a forgotten PIN code,i want information about a forgotten pin code,ACCOUNT,recover_password,BL,False,0.6991870569998484
+how could i find infrmation about pro account removals,how could i find infrmation about pro account removals,ACCOUNT,delete_account,BILMPQZ,False,0.42308531869564664
+want help submitting another bloody shipping address,want help submitting another bloody shipping address,SHIPPING,set_up_shipping_address,BLQW,False,0.4373410878452996
+the shipping address changed could ya help me changing it,the shipping address changed could ya help me changing it,SHIPPING,change_shipping_address,BCIPQ,False,0.4616118045391594
+i want assistance tocancel order {{Order Number}},i want assistance tocancel order ph_order_number,ORDER,cancel_order,BQZ,True,0.5867910067381432
+help getting a reimbursement of my money,help getting a reimbursement of my money,REFUND,get_refund,BL,False,0.52213374323682
+i have to submita secondary shipping address help me,i have to submita secondary shipping address help me,SHIPPING,set_up_shipping_address,BCLQZ,False,0.5103633136333676
+how can i contact a operator,how can i contact a operator,CONTACT,contact_human_agent,BILQZ,False,0.6527146510641619
+help me restoring my account key,help me restoring my account key,ACCOUNT,recover_password,BL,False,0.5098361521181369
+modifying freemium account,modifying freemium account,ACCOUNT,edit_account,BKL,False,0.5788994534005325
+i want help seeing my reimbursement status,i want help seeing my reimbursement status,REFUND,track_refund,BLQ,False,0.6296433201727879
+"I have lost the password of my user, help me reset it",i have lost the password of my user help me reset it,ACCOUNT,recover_password,BCLV,False,0.5299254666445664
+could ya help me checking the current status of my refund,could ya help me checking the current status of my refund,REFUND,track_refund,BILPQ,False,0.6643466366613014
+i cannot create a freemium account for my dad,i cannot create a freemium account for my dad,ACCOUNT,create_account,BELNQ,False,0.6141379787202113
+problems with cnceling purchase {{Order Number}},problems with cnceling purchase ph_order_number,ORDER,cancel_order,BLMZ,True,0.4663534279558733
+"I can't remembner my pass, can you help me to retrieve it?",i can't remembner my pass can you help me to retrieve it,ACCOUNT,recover_password,BCILQZ,False,0.6008518892630307
+repor sign-up problems,repor sign up problems,ACCOUNT,registration_problems,BLMZ,False,0.5422962562592625
+can you helo me switch something of order {{Order Number}}?,can you helo me switch something of order ph_order_number,ORDER,change_order,BILZ,True,0.6889229189456682
+i have a problem correcting the address,i have a problem correcting the address,SHIPPING,change_shipping_address,BLQ,False,0.6180520608892175
+edit information on freemium account,edit information on freemium account,ACCOUNT,edit_account,BKL,False,0.667384288363789
+I don't kmow how I can make a claim,i don't kmow how i can make a claim,FEEDBACK,complaint,BLZ,False,0.6299785729561149
+is it possible to change order {{Order Number}}?,is it possible to change order ph_order_number,ORDER,change_order,BI,True,0.6963326538664677
+need assistance solving an issue with online paymenst,need assistance solving an issue with online paymenst,PAYMENT,payment_issue,BLMQZ,False,0.5194070816910401
+I can't enter my fucking delivery address,i can't enter my fucking delivery address,SHIPPING,set_up_shipping_address,BLW,False,0.609384055597062
+i have issues trying to modify my shipping address,i have issues trying to modify my shipping address,SHIPPING,change_shipping_address,BLMQ,False,0.6308918935305643
+"I have to see your payment methods, can I get some help?",i have to see your payment methods can i get some help,PAYMENT,check_payment_methods,BCIL,False,0.6320151359189756
+what do i have to od to check order {{Order Number}} status,what do i have to od to check order ph_order_number status,ORDER,track_order,BIQZ,True,0.5597508113140814
+can I contactcustomer assistance?,can i contactcustomer assistance,CONTACT,contact_customer_service,BILZ,False,0.6224041577269867
+i have to find my invoice #12588 how todo it,i have to find my invoice 12588 how todo it,INVOICE,check_invoice,BCIQZ,False,0.5691330979165846
+where could I order a product?,where could i order a product,ORDER,place_order,BILP,False,0.48152108082896394
+can you help me inform of a fucking signup issue?,can you help me inform of a fucking signup issue,ACCOUNT,registration_problems,BILW,False,0.5722073274744122
+i do not know what i need to do to order some fo ur article,i do not know what i need to do to order some fo ur article,ORDER,place_order,BELMQZ,False,0.6160866342173086
+can you hwlp me talking with a person?,can you hwlp me talking with a person,CONTACT,contact_human_agent,BILZ,False,0.5352905842820932
+how can I retrieve the PIN code opf my profile?,how can i retrieve the pin code opf my profile,ACCOUNT,recover_password,BILZ,False,0.5916691741799515
+where can i shop something,where can i shop something,ORDER,place_order,BILQ,False,0.5728692280885984
+problem with {{Account Category}} acount deletions,problem with ph_account_category acount deletions,ACCOUNT,delete_account,BLMZ,True,0.6160296613243046
+where could i submit a goddamn secondary delivery address,where could i submit a goddamn secondary delivery address,SHIPPING,set_up_shipping_address,BILPQW,False,0.5672945633231521
+I want help to check what damn delivery methods I can choose,i want help to check what damn delivery methods i can choose,DELIVERY,delivery_options,BLMW,False,0.6916534884392516
+do ya have an e-mail to leave a comment for ur products,do ya have an e mail to leave a comment for ur products,FEEDBACK,review,BILQ,False,0.6810182853837358
+I don't know how I can reset my accont pwd,i don't know how i can reset my accont pwd,ACCOUNT,recover_password,BLQZ,False,0.6042001234662466
+"I would like to create a {{Account Type}} account, how can I do it?",i would like to create a ph_account_type account how can i do it,ACCOUNT,create_account,BCILP,True,0.6747914143511334
+where could i cancel mycorporate newsletter subscription,where could i cancel mycorporate newsletter subscription,SUBSCRIPTION,newsletter_subscription,BILPQZ,False,0.6598415521621324
+purchase {{Order Number}} ststus,purchase ph_order_number ststus,ORDER,track_order,BKLZ,True,0.6618035033158743
+I do not know how I could write an opinion for a product,i do not know how i could write an opinion for a product,FEEDBACK,review,BELP,False,0.683489277526823
+i want assistance with my onlinhe registration,i want assistance with my onlinhe registration,ACCOUNT,registration_problems,BLQZ,False,0.5126693416363646
+"I paid {{Currency Symbol}}{{Refund Amount}} for this purchase, how can I get a rebate?",i paid ph_currency_symbol ph_refund_amount for this purchase how can i get a rebate,REFUND,get_refund,BCILM,True,0.6728906428099845
+do you have a method to leave a review about a service?,do you have a method to leave a review about a service,FEEDBACK,review,BIL,False,0.6494477459924359
+"I don't use the goddamn gold account, I want to delete it",i don't use the goddamn gold account i want to delete it,ACCOUNT,delete_account,BCLW,False,0.5096875904614149
+I need assistance seeing my reimbursement current status,i need assistance seeing my reimbursement current status,REFUND,track_refund,BL,False,0.6402565696368847
+check purchase {{Order Number}} goddamn status,check purchase ph_order_number goddamn status,ORDER,track_order,BLW,True,0.5471713124810033
+where can i find information about a lost pwd,where can i find information about a lost pwd,ACCOUNT,recover_password,BILQ,False,0.5649889863384897
+i try to getinvoice #85632,i try to getinvoice 85632,INVOICE,get_invoice,BQZ,False,0.42236251869480834
+need help solving a payment error,need help solving a payment error,PAYMENT,payment_issue,BLQ,False,0.6707095973406392
+I want supports editing my address,i want supports editing my address,SHIPPING,change_shipping_address,BLM,False,0.6778463714923666
+I need assistance seeing my bill #12588,i need assistance seeing my bill 12588,INVOICE,check_invoice,BL,False,0.6374795631801724
+i want assistance earning some products,i want assistance earning some products,ORDER,place_order,BLMQ,False,0.562965445844983
+i want assistance checking what paytment methods ya accept,i want assistance checking what paytment methods ya accept,PAYMENT,check_payment_methods,BQZ,False,0.6643841419722979
+"the experience with your service was bad, file a reclamation",the experience with your service was bad file a reclamation,FEEDBACK,complaint,BCL,False,0.616844295312538
+problem with premium account terminations,problem with premium account terminations,ACCOUNT,delete_account,BLM,False,0.6340838750866564
+"I need to modify the data on my profile, could you help me?",i need to modify the data on my profile could you help me,ACCOUNT,edit_account,BCILP,False,0.6121772033184973
+i cannot talk with a operator,i cannot talk with a operator,CONTACT,contact_human_agent,BELQZ,False,0.4866656637249428
+"I am not happy with your service, how can I make a claim?",i am not happy with your service how can i make a claim,FEEDBACK,complaint,BCEIL,False,0.5748892851562971
+how could I switch some products of order {{Order Number}}?,how could i switch some products of order ph_order_number,ORDER,change_order,BILMP,True,0.6332270527407391
+I want assistance to see your allowed payment modalties,i want assistance to see your allowed payment modalties,PAYMENT,check_payment_methods,BLZ,False,0.6848612048705666
+what do I need to do to check the shipment options?,what do i need to do to check the shipment options,DELIVERY,delivery_options,BIL,False,0.6748182611139129
+I don't know how I can cotnact somebody,i don't know how i can cotnact somebody,CONTACT,contact_human_agent,BLZ,False,0.5078785562179745
+what shipping methods do I have?,what shipping methods do i have,DELIVERY,delivery_options,BILM,False,0.5965995743462988
+I don't know how to buy some of your item,i don't know how to buy some of your item,ORDER,place_order,BM,False,0.6795881596540265
+i have toget invoice #00108 can ya help me,i have toget invoice 00108 can ya help me,INVOICE,get_invoice,BCIQZ,False,0.4095644633304181
+can ya help me speak to customer service,can ya help me speak to customer service,CONTACT,contact_customer_service,BILQ,False,0.6563311493624004
+could I see the damn shipment methods?,could i see the damn shipment methods,DELIVERY,delivery_options,BILPW,False,0.4980552773789261
+I don't know what to do to seak to a person,i don't know what to do to seak to a person,CONTACT,contact_human_agent,BLZ,False,0.6184546509671421
+could ya help me get my invoice #37777,could ya help me get my invoice 37777,INVOICE,get_invoice,BIPQ,False,0.6415238115740571
+I expect a rebate of {{Refund Amount}} dollars,i expect a rebate of ph_refund_amount dollars,REFUND,track_refund,BL,True,0.6880145674334411
+i have got to restore my user pwd,i have got to restore my user pwd,ACCOUNT,recover_password,BLQ,False,0.632164587765547
+i cannot find the invoice from {{Person Name}} find it for me,i cannot find the invoice from ph_person_name find it for me,INVOICE,check_invoice,BCELQ,True,0.6747279057009632
+i cannot check the refund current status,i cannot check the refund current status,REFUND,track_refund,BELNQ,False,0.6628844990106699
+i dont know what to do to see when mt order is gonna arrive,i dont know what to do to see when mt order is gonna arrive,DELIVERY,delivery_period,BLQZ,False,0.6939007740881047
+I try to delete a fucking standard account,i try to delete a fucking standard account,ACCOUNT,delete_account,BLW,False,0.5063853960370519
+"I ain't registered, how to open a standard account with you?",i ain't registered how to open a standard account with you,ACCOUNT,create_account,BCIL,False,0.6793393711154764
+closing pro account,closing pro account,ACCOUNT,delete_account,BKL,False,0.5715721309782045
+can ya help me inform of a trouble with payment,can ya help me inform of a trouble with payment,PAYMENT,payment_issue,BILQ,False,0.6905205900138284
+"I doln't want order {{Order Number}}, can you cancel it?",i doln't want order ph_order_number can you cancel it,ORDER,cancel_order,BCINZ,True,0.5835707545265245
+ya have a way to send some feedack for ur company,ya have a way to send some feedack for ur company,FEEDBACK,review,BILQZ,False,0.46190087136419655
+"I lost bill #85632, could you mail it to me?",i lost bill 85632 could you mail it to me,INVOICE,get_invoice,BCILP,False,0.6886903553423093
+can ay help me notifying of a trouble with payment,can ay help me notifying of a trouble with payment,PAYMENT,payment_issue,BILQZ,False,0.6419168079052746
+can you help me call fucking customer sujpport?,can you help me call fucking customer sujpport,CONTACT,contact_customer_service,BILWZ,False,0.5299399959074466
+change data on {{Account Type}} account,change data on ph_account_type account,ACCOUNT,edit_account,BKL,True,0.6923106174542596
+i do not know how i can earn several of ur product,i do not know how i can earn several of ur product,ORDER,place_order,BELMQ,False,0.6377486237310089
+"I do not understand anything you say, talk with a live agent",i do not understand anything you say talk with a live agent,CONTACT,contact_human_agent,BCEL,False,0.6043282734718525
+is there an e-mail to send a review for your products?,is there an e mail to send a review for your products,FEEDBACK,review,BIL,False,0.6563966076000785
+"I need to open a new fucking standard account, help me",i need to open a new fucking standard account help me,ACCOUNT,create_account,BCLW,False,0.5568078177420315
+"I have lost invoice #37777, could you mail it to me?",i have lost invoice 37777 could you mail it to me,INVOICE,get_invoice,BCILP,False,0.6122275815776521
+i cant reset the passwodr of my profile,i cant reset the passwodr of my profile,ACCOUNT,recover_password,BLNQZ,False,0.5803449584647606
+can I delete several articles from purchase {{Order Number}}?,can i delete several articles from purchase ph_order_number,ORDER,change_order,BILM,True,0.6918875580542406
+can ya help me purchase several items,can ya help me purchase several items,ORDER,place_order,BILMQ,False,0.6165268483480895
+I need assistance downloading my bill #12588,i need assistance downloading my bill 12588,INVOICE,get_invoice,BL,False,0.6382275672615257
+look for my invoices from {{Person Name}},look for my invoices from ph_person_name,INVOICE,check_invoice,BLM,True,0.699742213257865
+"I no longer make use of my pro account, I try to delete it",i no longer make use of my pro account i try to delete it,ACCOUNT,delete_account,BCEL,False,0.6610068905031915
+create {{Account Type}} cacount,create ph_account_type cacount,ACCOUNT,create_account,BKZ,True,0.561668211301391
+I have to locate my invoice #37777,i have to locate my invoice 37777,INVOICE,check_invoice,BL,False,0.6867725554334683
+there are issues modifying my address,there are issues modifying my address,SHIPPING,change_shipping_address,BLM,False,0.5864891722368037
+why I can't set up my delivery address avlid,why i can't set up my delivery address avlid,SHIPPING,set_up_shipping_address,BLZ,False,0.699831539362735
+I'm not happy with ur work how do i make a claim,i'm not happy with ur work how do i make a claim,FEEDBACK,complaint,BCEILQ,False,0.5453324839471424
+want assistance seeing bill #37777,want assistance seeing bill 37777,INVOICE,check_invoice,BLQ,False,0.5575163794528436
+where do i report a registration problem,where do i report a registration problem,ACCOUNT,registration_problems,BILQ,False,0.6431162014516731
+what options for shipment are available?,what options for shipment are available,DELIVERY,delivery_options,BILM,False,0.5319224060633878
+"I can't remember my bloody user key, how to reset it?",i can't remember my bloody user key how to reset it,ACCOUNT,recover_password,BCILW,False,0.616510148512974
+I need help with changing order {{Order Number}},i need help with changing order ph_order_number,ORDER,change_order,B,True,0.6905928719048586
+"I would like to list the accepted payment options, help me",i would like to list the accepted payment options help me,PAYMENT,check_payment_methods,BCLP,False,0.688997356532708
+i dont know how i can change to tye {{Account Type}} account,i dont know how i can change to tye ph_account_type account,ACCOUNT,switch_account,BLQZ,True,0.6815225178602369
+modifying details on standard account,modifying details on standard account,ACCOUNT,edit_account,BKLM,False,0.6986274471787863
+there is a trouble trying to update the shipping address,there is a trouble trying to update the shipping address,SHIPPING,change_shipping_address,BL,False,0.6617841704358528
+I am calling to check what bloody shipping methods I have,i am calling to check what bloody shipping methods i have,DELIVERY,delivery_options,BLMW,False,0.6638237295650142
+i want information about modifying my shipping address,i want information about modifying my shipping address,SHIPPING,change_shipping_address,BLQ,False,0.6702803471796767
+canuhelp me to see the cancellation penalty,canuhelp me to see the cancellation penalty,CANCEL,check_cancellation_fee,BILQZ,False,0.6419900956881113
+could uhelp me switch  some articles of order {{Order Number}},could uhelp me switch some articles of order ph_order_number,ORDER,change_order,BILMPQZ,True,0.6336832527273075
+support changing my shipping address,support changing my shipping address,SHIPPING,change_shipping_address,BL,False,0.5948469897370028
+modify standard account,modify standard account,ACCOUNT,edit_account,BKL,False,0.557094427893662
+I need assistance to make a consumre reclamation,i need assistance to make a consumre reclamation,FEEDBACK,complaint,BLZ,False,0.5219672544786143
+I need assistance unsubscribing to your fucking newsletter,i need assistance unsubscribing to your fucking newsletter,SUBSCRIPTION,newsletter_subscription,BLW,False,0.644587334666511
+i want assistance getting the  bloody bill from {{Person Name}},i want assistance getting the bloody bill from ph_person_name,INVOICE,get_invoice,BLQWZ,True,0.574706422205306
+can ya tell me more abuot unsubscribing from ur newsletter,can ya tell me more abuot unsubscribing from ur newsletter,SUBSCRIPTION,newsletter_subscription,BILQZ,False,0.5814618664310006
+"I have to send my feedback about your company, help me",i have to send my feedback about your company help me,FEEDBACK,review,BCL,False,0.6643623576798846
+what do Ihave to do to download my invoice #85632?,what do ihave to do to download my invoice 85632,INVOICE,get_invoice,BILZ,False,0.6858443000038172
+i dont know how to restore the pin of myuser account,i dont know how to restore the pin of myuser account,ACCOUNT,recover_password,BLQZ,False,0.559770599314813
+I need help restoring the PIN of my profile,i need help restoring the pin of my profile,ACCOUNT,recover_password,BL,False,0.6608235314039332
+switching to standard account,switching to standard account,ACCOUNT,switch_account,BK,False,0.6473588684636231
+can uhelp me see my reimbursement current status,can uhelp me see my reimbursement current status,REFUND,track_refund,BILQ,False,0.6962219463734116
+I am oloking for information about the pass reset,i am oloking for information about the pass reset,ACCOUNT,recover_password,BELQZ,False,0.5223574070115615
+I don't know how I can obtain a refund,i don't know how i can obtain a refund,REFUND,get_refund,BL,False,0.6652456643403051
+I need help checking the biol #37777,i need help checking the biol 37777,INVOICE,check_invoice,BLZ,False,0.6763829763521215
+how do i check purchasae {{Order Number}} current status,how do i check purchasae ph_order_number current status,ORDER,track_order,BILQZ,True,0.6135011065694241
+can ya help me using the bloody platinum accoiunt,can ya help me using the bloody platinum accoiunt,ACCOUNT,switch_account,BIQWZ,False,0.5694005199939677
+assistance with cancelling pucrhase {{Order Number}},assistance with cancelling pucrhase ph_order_number,ORDER,cancel_order,BLZ,True,0.6623013806049685
+can uhelp me downloading the invoice from {{Person Name}},can uhelp me downloading the invoice from ph_person_name,INVOICE,get_invoice,BILQ,True,0.6554128690874781
+wanna check the iwthdrawal penalty,wanna check the iwthdrawal penalty,CANCEL,check_cancellation_fee,BLQZ,False,0.6306471016630044
+can uhlep me use the {{Account Type}} account,can uhlep me use the ph_account_type account,ACCOUNT,switch_account,BIQZ,True,0.5089888188243603
+can you help me solve a problem with online payment?,can you help me solve a problem with online payment,PAYMENT,payment_issue,BIL,False,0.6085318044848912
+where to check te termination charges,where to check te termination charges,CANCEL,check_cancellation_fee,BILMQZ,False,0.6160393366964394
+"I want to edit my account, could I get some help?",i want to edit my account could i get some help,ACCOUNT,edit_account,BCIP,False,0.5803316262629755
+i dont know how i could see when my shipment is gonna arrive,i dont know how i could see when my shipment is gonna arrive,DELIVERY,delivery_period,BLPQ,False,0.6887180778190986
+need hepl looking for my invoices from {{Person Name}},need hepl looking for my invoices from ph_person_name,INVOICE,check_invoice,BLMQZ,True,0.5441324513789743
+where do I see my rebate status?,where do i see my rebate status,REFUND,track_refund,BIL,False,0.6576148238365722
+see early termination charges,see early termination charges,CANCEL,check_cancellation_fee,BKLM,False,0.6766396718446795
+how long till i get a compensation of mnoney,how long till i get a compensation of mnoney,REFUND,get_refund,BILQZ,False,0.6416188285984872
+cani file a customer claim,cani file a customer claim,FEEDBACK,complaint,BILQZ,False,0.6913102313335897
+errors setting a delivery address up,errors setting a delivery address up,SHIPPING,set_up_shipping_address,BLM,False,0.5971115956043379
+have a problem with a standard account cancellation,have a problem with a standard account cancellation,ACCOUNT,delete_account,BLQ,False,0.6774848393880444
+editing data on freemium account,editing data on freemium account,ACCOUNT,edit_account,BL,False,0.6866653851812592
+I do not know how I can inform of a problem with a signup,i do not know how i can inform of a problem with a signup,ACCOUNT,registration_problems,BEL,False,0.6874083722383028
+how can i purchasse a product,how can i purchasse a product,ORDER,place_order,BILQZ,False,0.4742782238823359
+problems with my pass reset,problems with my pass reset,ACCOUNT,recover_password,BLMQ,False,0.6006642009869237
+I do not know what to do to see the termination charge,i do not know what to do to see the termination charge,CANCEL,check_cancellation_fee,BEL,False,0.6963937309143988
+problem with swappingt some articles of purchase {{Order Number}},problem with swappingt some articles of purchase ph_order_number,ORDER,change_order,BLMZ,True,0.6542476671681298
+how do i sett up my fucking delivery address,how do i sett up my fucking delivery address,SHIPPING,set_up_shipping_address,BILQWZ,False,0.45683609653491575
+where can i file a customer complaint agaist ur company,where can i file a customer complaint agaist ur company,FEEDBACK,complaint,BILQZ,False,0.6750822414254581
+could i check when my package is gonna arive,could i check when my package is gonna arive,DELIVERY,delivery_period,BILPQZ,False,0.674979586019146
+help informing of a fucking payment problem,help informing of a fucking payment problem,PAYMENT,payment_issue,BLW,False,0.5295768574685121
+I do not know how I can speam with customer support,i do not know how i can speam with customer support,CONTACT,contact_customer_service,BELZ,False,0.6549333544223376
+"I lost the PIN of my user, I want help to retrieve it",i lost the pin of my user i want help to retrieve it,ACCOUNT,recover_password,BCL,False,0.6252942049973536
+how to file a bloody customer complaint?,how to file a bloody customer complaint,FEEDBACK,complaint,BILW,False,0.5322340564018709
+help me contact aperson,help me contact aperson,CONTACT,contact_human_agent,BLZ,False,0.5742108274221271
+i do not know how to update my personal info,i do not know how to update my personal info,ACCOUNT,edit_account,BELQ,False,0.6031962289840394
+change details on standard account,change details on standard account,ACCOUNT,edit_account,BKLM,False,0.6826749771671984
+"I have got to edit my damn user, could I get some help?",i have got to edit my damn user could i get some help,ACCOUNT,edit_account,BCIPW,False,0.5438444865077872
+need help sending osme feedback for your services,need help sending osme feedback for your services,FEEDBACK,review,BLQZ,False,0.6915350656852928
+i have got to retrieve my account pin how could i do it,i have got to retrieve my account pin how could i do it,ACCOUNT,recover_password,BCILPQ,False,0.6321272848793645
+how to contact soembody?,how to contact soembody,CONTACT,contact_human_agent,BILZ,False,0.6223762329021472
+can you help me to inform of signup errors?,can you help me to inform of signup errors,ACCOUNT,registration_problems,BILM,False,0.655944714663509
+is it possible to buy several items,is it possible to buy several items,ORDER,place_order,BIMQ,False,0.6777537798685441
+seebills from {{Person Name}},seebills from ph_person_name,INVOICE,check_invoice,BKLMZ,True,0.5654666253762849
+is there a method to submit a review for ur company,is there a method to submit a review for ur company,FEEDBACK,review,BILQ,False,0.6536485529942847
+help me to reporty sign-up issues,help me to reporty sign up issues,ACCOUNT,registration_problems,BLMZ,False,0.6528740734974773
+can uhelp me changing some items of order {{Order Number}},can uhelp me changing some items of order ph_order_number,ORDER,change_order,BIMQ,True,0.6378586196948729
+"you are not helpful, can I speak with a person?",you are not helpful can i speak with a person,CONTACT,contact_human_agent,BCEIL,False,0.6628568296025159
+deleting {{Account Type}} account,deleting ph_account_type account,ACCOUNT,delete_account,BKL,True,0.645821235260556
+I want to download the damn invoices from {{Person Name}},i want to download the damn invoices from ph_person_name,INVOICE,get_invoice,BLMW,True,0.6667922287815593
+wanna know more about thesubscription to ur newsletter,wanna know more about thesubscription to ur newsletter,SUBSCRIPTION,newsletter_subscription,BLQZ,False,0.6218923464866071
+assistance to locate hte bill from {{Person Name}},assistance to locate hte bill from ph_person_name,INVOICE,check_invoice,BLZ,True,0.6691769740465269
+"I need to speak to customer assistance, how can I do it?",i need to speak to customer assistance how can i do it,CONTACT,contact_customer_service,BCIL,False,0.6619435667553765
+i have a problem with an adress update,i have a problem with an adress update,SHIPPING,change_shipping_address,BLQZ,False,0.4173657695581532
+"I never use the {{Account Type}} account, can you help me to cancel it?",i never use the ph_account_type account can you help me to cancel it,ACCOUNT,delete_account,BCEIL,True,0.6099850331281554
+help me informing of signup errors,help me informing of signup errors,ACCOUNT,registration_problems,BLM,False,0.596491579327692
+I'm trying to inform of a error with signup,i'm trying to inform of a error with signup,ACCOUNT,registration_problems,BLQZ,False,0.6694563735131084
+"I want to see the damn status of my reimbursement, help me",i want to see the damn status of my reimbursement help me,REFUND,track_refund,BCLW,False,0.6306325611287533
+need to buy some of ur item,need to buy some of ur item,ORDER,place_order,BMQ,False,0.6881520502334286
+i have got to acquire sme articles help me,i have got to acquire sme articles help me,ORDER,place_order,BCLMQZ,False,0.49640028737287994
+where do i edit my delivery address,where do i edit my delivery address,SHIPPING,change_shipping_address,BILQ,False,0.6222882383114151
+"I cannot find my invoice #12588, will you mail it to me?",i cannot find my invoice 12588 will you mail it to me,INVOICE,get_invoice,BCEILP,False,0.6187411326507505
+help me restoring my user pin,help me restoring my user pin,ACCOUNT,recover_password,BLQ,False,0.562384581342908
+I'd like to unsubscrie to the corporate newsletter help me,i'd like to unsubscrie to the corporate newsletter help me,SUBSCRIPTION,newsletter_subscription,BCLPQZ,False,0.5628676821332808
+i do not know what to od to cancel the freemium account,i do not know what to od to cancel the freemium account,ACCOUNT,delete_account,BELQZ,False,0.5569517663084926
+I do not know what I need to do to receive reimbursemenrs,i do not know what i need to do to receive reimbursemenrs,REFUND,get_refund,BELMZ,False,0.6838160089548432
+"I cannot register,I have got to inform of signup problems",i cannot register i have got to inform of signup problems,ACCOUNT,registration_problems,BCELMNZ,False,0.6263549441454105
+i want help unsubscribnig from ur corporate newsletter,i want help unsubscribnig from ur corporate newsletter,SUBSCRIPTION,newsletter_subscription,BLQZ,False,0.6252637938034991
+I'm trying to find information about my pin recovery,i'm trying to find information about my pin recovery,ACCOUNT,recover_password,BELQ,False,0.6150921043559939
+I have errors signing up,i have errors signing up,ACCOUNT,registration_problems,BLM,False,0.6303907350562875
+"I would like to track the reimbursement, how could I do it?",i would like to track the reimbursement how could i do it,REFUND,track_refund,BCILP,False,0.6705997006033197
+correct details on premium account,correct details on premium account,ACCOUNT,edit_account,BKLM,False,0.6785230194615559
+change information on {{Account Type}} account,change information on ph_account_type account,ACCOUNT,edit_account,BKL,True,0.6784823455957734
+I don't know how to lodge a condumer reclamation,i don't know how to lodge a condumer reclamation,FEEDBACK,complaint,BLZ,False,0.661520669115935
+"I purchased some item, help canceling one of the orders",i purchased some item help canceling one of the orders,ORDER,cancel_order,BCLM,False,0.3596665349512709
+where doI send feedback about your company?,where doi send feedback about your company,FEEDBACK,review,BILZ,False,0.6552527777424321
+is it possible to buy several of your item?,is it possible to buy several of your item,ORDER,place_order,BIM,False,0.6396825028873908
+deliveries to {{Delivery City}},deliveries to ph_delivery_city,DELIVERY,delivery_options,BS,True,0.6193067351116808
+where can I get bloody rebates of money?,where can i get bloody rebates of money,REFUND,get_refund,BILMW,False,0.46883499487596214
+I want assistance ordering several of your article,i want assistance ordering several of your article,ORDER,place_order,BLM,False,0.672364732084637
+ehlp checking your allowed payment options,ehlp checking your allowed payment options,PAYMENT,check_payment_methods,BLZ,False,0.6667714376637915
+what do I need to do to delete a goddamn gold account?,what do i need to do to delete a goddamn gold account,ACCOUNT,delete_account,BILW,False,0.6079524039235445
+help notifying of a fucking error with online payments,help notifying of a fucking error with online payments,PAYMENT,payment_issue,BLMW,False,0.6278716958634187
+I do not know what I need to do to egt the bill #85632,i do not know what i need to do to egt the bill 85632,INVOICE,get_invoice,BELZ,False,0.6819727002888477
+I have a truble editing my shipping address,i have a truble editing my shipping address,SHIPPING,change_shipping_address,BLZ,False,0.6287394719986256
+can uhelp me seeing in which cases can i sak for a refund,can uhelp me seeing in which cases can i sak for a refund,REFUND,check_refund_policy,BILQZ,False,0.6895780786502923
+i want help obtaining compensations of money,i want help obtaining compensations of money,REFUND,get_refund,BLMQ,False,0.6376541912784932
+whatdo i have to do to create a goddamn {{Account Type}} account,whatdo i have to do to create a goddamn ph_account_type account,ACCOUNT,create_account,BIQWZ,True,0.5618314590781679
+how do i obtain a reimbursement of money,how do i obtain a reimbursement of money,REFUND,get_refund,BILQ,False,0.6692833104342613
+is it possible to restore my fucking user key?,is it possible to restore my fucking user key,ACCOUNT,recover_password,BILW,False,0.6226909185219234
+I need assistance to speak to na assistant,i need assistance to speak to na assistant,CONTACT,contact_human_agent,BLZ,False,0.5912711319806491
+wanna acquire some of ur article,wanna acquire some of ur article,ORDER,place_order,BLMQ,False,0.6279752326592241
+help me checking the goddamn reimbursement current status,help me checking the goddamn reimbursement current status,REFUND,track_refund,BLW,False,0.5123744796923501
+I need to contct an operator,i need to contct an operator,CONTACT,contact_human_agent,BLZ,False,0.6880943947089099
+I do not know how  I can reset my access key,i do not know how i can reset my access key,ACCOUNT,recover_password,BELZ,False,0.6829521679672577
+I have a trouble setting a secondary delivery address up,i have a trouble setting a secondary delivery address up,SHIPPING,set_up_shipping_address,BL,False,0.6826779663686295
+where could I send feedback for your services?,where could i send feedback for your services,FEEDBACK,review,BILP,False,0.6727689427687862
+I call to write a bloody opinion for a product,i call to write a bloody opinion for a product,FEEDBACK,review,BLW,False,0.5253386196493256
+I ned assistance to get my invoice #12588,i ned assistance to get my invoice 12588,INVOICE,get_invoice,BZ,False,0.5783989992292682
+I want to know more about receiging your company newsletter,i want to know more about receiging your company newsletter,SUBSCRIPTION,newsletter_subscription,BLZ,False,0.6772277555550792
+where do I buy several products?,where do i buy several products,ORDER,place_order,BILM,False,0.5833352285083817
+ya have a free of charge phone no to call customer service,ya have a free of charge phone no to call customer service,CONTACT,contact_customer_service,BILQZ,False,0.581534953647972
+would it be possible to ask for compensations of my money?,would it be possible to ask for compensations of my money,REFUND,get_refund,BILMP,False,0.5976163739704364
+swithcing to standard account,swithcing to standard account,ACCOUNT,switch_account,BKZ,False,0.5921683814106019
+inform of an issue with an registration,inform of an issue with an registration,ACCOUNT,registration_problems,BLZ,False,0.6790140988843927
+I don't know what I have to do to speak to somebody,i don't know what i have to do to speak to somebody,CONTACT,contact_human_agent,BL,False,0.6826198235476333
+wanna earn some of ur article,wanna earn some of ur article,ORDER,place_order,BLMQ,False,0.6146076585879885
+"I have entered a wrong fucking delivery address, correct it",i have entered a wrong fucking delivery address correct it,SHIPPING,change_shipping_address,BCLW,False,0.671848675738385
+"I don't want this item, help me cancel purchase {{Order Number}}",i don't want this item help me cancel purchase ph_order_number,ORDER,cancel_order,BCLN,True,0.6549191281572595
+is it possible tomodify order {{Order Number}},is it possible tomodify order ph_order_number,ORDER,change_order,BILQZ,True,0.5766136634047292
+updating gold account,updating gold account,ACCOUNT,edit_account,BKL,False,0.577451156863322
+wanna place an order can ya help me,wanna place an order can ya help me,ORDER,place_order,BCILQ,False,0.5836673533799864
+help me seeing your damn refund policy,help me seeing your damn refund policy,REFUND,check_refund_policy,BLW,False,0.6527693781159338
+would ugive me information about editing my delivery address,would ugive me information about editing my delivery address,SHIPPING,change_shipping_address,BILPQ,False,0.6451394733100204
+what do I have to doto download the invoice #85632?,what do i have to doto download the invoice 85632,INVOICE,get_invoice,BILZ,False,0.6453286623537811
+I am trying to find information about a forgotten PIN code,i am trying to find information about a forgotten pin code,ACCOUNT,recover_password,BEL,False,0.5995547471391037
+help me set my goddamn delivery address up,help me set my goddamn delivery address up,SHIPPING,set_up_shipping_address,BLW,False,0.6793401170662634
+need assistance to delete my standard acciunt,need assistance to delete my standard acciunt,ACCOUNT,delete_account,BLQZ,False,0.5947005028385594
+switch to thepremium account,switch to thepremium account,ACCOUNT,switch_account,BZ,False,0.6305285394912293

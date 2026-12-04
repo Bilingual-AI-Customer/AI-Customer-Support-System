@@ -1,0 +1,6 @@
+,accuracy,accuracy,macro_F1,macro_F1
+model,BERT,TF-IDF+LR,BERT,TF-IDF+LR
+set,,,,
+hard_subset,0.9992,0.9984,0.9988,0.9978
+original_test,0.9994,0.999,0.9995,0.9991
+realistic,0.8091,0.7545,0.8016,0.7573

@@ -1,0 +1,111 @@
+text,category,intent
+"Hi, I signed up yesterday but never got the verification email and now I can't log in at all. I've checked spam twice.",ACCOUNT,registration_problems
+I forgot my password and the reset link you sent says it's expired. Can you send a new one?,ACCOUNT,recover_password
+"please delete my account and all my data, I don't use the service anymore",ACCOUNT,delete_account
+My email address changed after I switched jobs. How do I update it on my profile?,ACCOUNT,edit_account
+"i want to move from my free account to the business one, whats the process",ACCOUNT,switch_account
+Trying to create an account for my mom but the form keeps rejecting her phone number,ACCOUNT,registration_problems
+"cant remember the password nor the email i used lol, help me get back into my account",ACCOUNT,recover_password
+"Need to change the name on my account, it has a typo in my surname",ACCOUNT,edit_account
+Is it possible to open a second account with the same email? I want one for work and one personal,ACCOUNT,create_account
+I'd like to close my profile permanently. What do I have to do?,ACCOUNT,delete_account
+"If I cancel my order after it has shipped, will I be charged any fee?",CANCEL,check_cancellation_fee
+Before I cancel my plan I need to know if there's an early termination fee,CANCEL,check_cancellation_fee
+how much does it cost to cancel a booking made 2 days ago,CANCEL,check_cancellation_fee
+Are there any penalties for cancelling within the first week?,CANCEL,check_cancellation_fee
+Do you charge a cancellation fee if I change my mind? I haven't received anything yet.,CANCEL,check_cancellation_fee
+whats ur policy on cancellation charges?? thinking of cancelling,CANCEL,check_cancellation_fee
+I want to understand the fees involved if I terminate my contract early.,CANCEL,check_cancellation_fee
+Will I lose money if I cancel my purchase now?,CANCEL,check_cancellation_fee
+Can you tell me the fee for cancelling an order that's already being processed?,CANCEL,check_cancellation_fee
+is there a charge for canceling my reservation at the last minute,CANCEL,check_cancellation_fee
+Your chatbot isn't helping me. I need to talk to a real person right now.,CONTACT,contact_human_agent
+What's the phone number for customer service and when are you open?,CONTACT,contact_customer_service
+Can someone from your team call me back? I've explained my problem three times already.,CONTACT,contact_human_agent
+how do i reach support by email,CONTACT,contact_customer_service
+get me a human agent pls,CONTACT,contact_human_agent
+Is there a live chat available on weekends?,CONTACT,contact_customer_service
+I'd rather speak to a representative than keep typing here,CONTACT,contact_human_agent
+Where can I find your customer service hours?,CONTACT,contact_customer_service
+"Please connect me with a supervisor, this is urgent.",CONTACT,contact_human_agent
+"whats the best way to contact you guys, ive been trying for days",CONTACT,contact_customer_service
+How long will delivery take to Alexandria? I need it before the weekend.,DELIVERY,delivery_period
+Do you offer same-day or express delivery in my area?,DELIVERY,delivery_options
+"my package was supposed to arrive in 3 days, is that still the estimate?",DELIVERY,delivery_period
+What delivery options do you have besides standard? Maybe pick up from a store?,DELIVERY,delivery_options
+When can I expect my order to get to me? It's a gift and the date matters,DELIVERY,delivery_period
+"Can I choose a delivery time slot, I'm only home after 6pm",DELIVERY,delivery_options
+how many days does it normally take for international delivery,DELIVERY,delivery_period
+Is there a cheaper delivery method if I don't need it fast?,DELIVERY,delivery_options
+What's the usual delivery period for big items like furniture?,DELIVERY,delivery_period
+do u deliver on fridays and holidays?,DELIVERY,delivery_options
+I've been a customer for years and the service has gotten really bad lately. Waited 40 minutes on hold today.,FEEDBACK,complaint
+"Just wanted to say your delivery guy was super polite and helpful, thanks!",FEEDBACK,review
+The product arrived broken and nobody answers my emails. This is unacceptable.,FEEDBACK,complaint
+where can i leave a review for the item i bought? its great,FEEDBACK,review
+I want to file a complaint about the way your agent spoke to me yesterday.,FEEDBACK,complaint
+Your website is confusing and keeps crashing at checkout. Please fix it.,FEEDBACK,complaint
+"Great experience overall, I'd like to write some feedback on your app",FEEDBACK,review
+"terrible experience, wrong item twice in a row, im really frustrated",FEEDBACK,complaint
+How can I rate my last purchase and leave comments for other buyers?,FEEDBACK,review
+I'm not happy with how my issue was handled and want it escalated formally.,FEEDBACK,complaint
+"I need the invoice for my last order for my company's accounting, with our tax number on it.",INVOICE,get_invoice
+Can you send me a copy of the bill for March? I lost the email.,INVOICE,get_invoice
+Why is there an extra charge on invoice 4821? I didn't order that.,INVOICE,check_invoice
+how do I download my invoices from the website,INVOICE,get_invoice
+Could you check that the total on my invoice is right? It looks higher than the quote.,INVOICE,check_invoice
+"i need a receipt for the refund request, where do i get it",INVOICE,get_invoice
+"The invoice has the wrong billing address, can you look at it?",INVOICE,check_invoice
+Please email me all my invoices from this year.,INVOICE,get_invoice
+"I want to verify the details on my latest invoice, something seems off",INVOICE,check_invoice
+where can I see my past bills,INVOICE,get_invoice
+I ordered two items yesterday and want to add a third before it ships.,ORDER,change_order
+Where is my order? The tracking page hasn't updated since Monday.,ORDER,track_order
+"I'd like to place an order for 50 units, is there a bulk process?",ORDER,place_order
+"please cancel my order, I ordered the wrong size",ORDER,cancel_order
+Can I change the color of the item I just ordered?,ORDER,change_order
+how do i check the status of what i bought last week,ORDER,track_order
+Trying to buy the blue jacket but the checkout won't let me complete the order,ORDER,place_order
+I accidentally ordered twice. Can you cancel the second one?,ORDER,cancel_order
+"Need to know when my order will be updated, it says 'processing' for 5 days",ORDER,track_order
+can i modify my order quantity after paying?,ORDER,change_order
+What payment methods do you accept? Do you take Fawry or cash on delivery?,PAYMENT,check_payment_methods
+My card was declined but the money left my bank account. What happened?,PAYMENT,payment_issue
+can i pay in installments,PAYMENT,check_payment_methods
+"I got charged twice for the same purchase, please look into it.",PAYMENT,payment_issue
+Do you accept PayPal or only credit cards?,PAYMENT,check_payment_methods
+"payment keeps failing at the last step, tried 3 different cards",PAYMENT,payment_issue
+Is it safe to save my card on your site? What other ways can I pay?,PAYMENT,check_payment_methods
+The app says my payment is pending since yesterday but I already paid.,PAYMENT,payment_issue
+Can I use a gift card together with a debit card?,PAYMENT,check_payment_methods
+"got an error code when i tried to pay, no idea what to do",PAYMENT,payment_issue
+The item doesn't work and I'd like my money back. I bought it 5 days ago.,REFUND,get_refund
+"I returned my order two weeks ago, when will I see the refund?",REFUND,track_refund
+What's your refund policy for opened products?,REFUND,check_refund_policy
+i want a refund for the wrong item you sent me,REFUND,get_refund
+"Still no refund after 10 days, can you check where it is?",REFUND,track_refund
+How many days do I have to ask for a refund?,REFUND,check_refund_policy
+"Please refund my subscription payment, I was charged after I cancelled.",REFUND,get_refund
+has my refund been approved yet? the status page is empty,REFUND,track_refund
+Do you refund shipping costs too or just the product?,REFUND,check_refund_policy
+"need my money back asap, order never arrived",REFUND,get_refund
+I moved last week. Can I change the shipping address on my open order?,SHIPPING,change_shipping_address
+How do I add a new shipping address to my account for gifts?,SHIPPING,set_up_shipping_address
+"put the wrong address at checkout, order isn't shipped yet, fix it pls",SHIPPING,change_shipping_address
+I want to set up a default address so I don't type it every time,SHIPPING,set_up_shipping_address
+Can the package be sent to my office instead of my home? I need to update it,SHIPPING,change_shipping_address
+Where do I enter my shipping details for the first time?,SHIPPING,set_up_shipping_address
+The courier says the address is incomplete. How do I correct it?,SHIPPING,change_shipping_address
+can I save more than one delivery address,SHIPPING,set_up_shipping_address
+Please update my address to the new apartment before you ship.,SHIPPING,change_shipping_address
+how to register a shipping address for my business,SHIPPING,set_up_shipping_address
+How do I sign up for your newsletter? I want to hear about discounts.,SUBSCRIPTION,newsletter_subscription
+I keep getting promo emails every day. How can I unsubscribe from the newsletter?,SUBSCRIPTION,newsletter_subscription
+please remove me from your mailing list,SUBSCRIPTION,newsletter_subscription
+Can I choose to receive the newsletter only once a week?,SUBSCRIPTION,newsletter_subscription
+"subscribed to the newsletter but never got a confirmation, is it working?",SUBSCRIPTION,newsletter_subscription
+Where can I manage my email subscriptions?,SUBSCRIPTION,newsletter_subscription
+i want to stop receiving your newsletters,SUBSCRIPTION,newsletter_subscription
+Is there a way to get news about new arrivals by email?,SUBSCRIPTION,newsletter_subscription
+Please add my second email to the newsletter too.,SUBSCRIPTION,newsletter_subscription
+"unsubscribe me, ive clicked the link 3 times and it still sends me stuff",SUBSCRIPTION,newsletter_subscription
