@@ -1,0 +1,1 @@
+{"T": 1.6787969991222298, "bert_thr": 0.7, "tfidf_thr": 0.5, "labels": ["ACCOUNT", "CANCEL", "CONTACT", "DELIVERY", "FEEDBACK", "INVOICE", "ORDER", "PAYMENT", "REFUND", "SHIPPING", "SUBSCRIPTION"]}

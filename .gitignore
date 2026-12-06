@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+models/bert_complaint_classifier/
+models/bert_complaint_classifier_backup/
+models/kb_embeddings.npz
+*.safetensors
+*.lock
+run*.txt
+.streamlit/
